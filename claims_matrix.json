@@ -1,5 +1,5 @@
 {
-  "claim_count": 226,
+  "claim_count": 248,
   "claims": [
     {
       "assumption_scope": "claim_level",
@@ -267,6 +267,619 @@
       "mapping_section": "Silver bridge mapping",
       "module": "AMLParadox",
       "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "paper_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ENT-RANGE-UNCHECKED",
+        "A-AE-LQ-GAINS",
+        "A-AE-ORDERED",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "agonismPayoff",
+      "manuscript_reference": "Gonzalez-Quandt linear-quadratic team-state payoff",
+      "mapping_section": "Core mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "paper_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ENT-RANGE-UNCHECKED",
+        "A-AE-LQ-GAINS",
+        "A-AE-ORDERED",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "endogenousFriction",
+      "manuscript_reference": "endogenised friction functional G(F) = sigma(1+eps(F))/(1+alpha)",
+      "mapping_section": "Core mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "paper_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ENT-RANGE-UNCHECKED",
+        "A-AE-LQ-GAINS",
+        "A-AE-ORDERED",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "entropy",
+      "manuscript_reference": "friction-dependent entropy definition (MODELLING ASSUMPTION)",
+      "mapping_section": "Core mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "paper_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ENT-RANGE-UNCHECKED",
+        "A-AE-LQ-GAINS",
+        "A-AE-ORDERED",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "frictionStar",
+      "manuscript_reference": "optimal friction dose F* = a/(2c)",
+      "mapping_section": "Core mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "paper_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ENT-RANGE-UNCHECKED",
+        "A-AE-LQ-GAINS",
+        "A-AE-ORDERED",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "gainA",
+      "manuscript_reference": "endogenised first-order gain g_A = sigma*a/(1+alpha)",
+      "mapping_section": "Core mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "paper_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ENT-RANGE-UNCHECKED",
+        "A-AE-LQ-GAINS",
+        "A-AE-ORDERED",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "gainC",
+      "manuscript_reference": "endogenised curvature cost g_C = sigma*c/(1+alpha)",
+      "mapping_section": "Core mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "paper_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ENT-RANGE-UNCHECKED",
+        "A-AE-LQ-GAINS",
+        "A-AE-ORDERED",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "wellDepth",
+      "manuscript_reference": "friction well depth G(0) - G(F*)",
+      "mapping_section": "Core mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-ENT-QUAD",
+        "A-AE-LQ-GAINS",
+        "A-AOC-ALPHA-DOM"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-13",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "agonismPayoff_eq_neg_endogenousFriction",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-13",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-LQ-GAINS",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-15",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "agonismPayoff_le_at_frictionStar",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-15",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-LQ-GAINS",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-14",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "agonism_optimum_eq_frictionStar",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-14",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-7",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "endogenousFriction_argmin_eq_singleton",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-7",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-9",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "endogenousFriction_argmin_invariant_stakes_alignment",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-9",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-ENT-QUAD",
+        "A-AE-ENT-RANGE-UNCHECKED"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-1",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "endogenousFriction_eq_friction",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-1",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-8",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "endogenousFriction_minimiser_invariant_stakes_alignment",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-8",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-4",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "endogenousFriction_star_le",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-4",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-5",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "endogenousFriction_star_lt",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-5",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AOC-ALPHA-DOM"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-3",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "endogenousFriction_sub_star",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-3",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-6",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "eq_frictionStar_of_forall_le",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-6",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-2",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "frictionStar_pos",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-2",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AOC-ALPHA-DOM"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-10",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "wellDepth_eq",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-10",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ORDERED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-12",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "wellDepth_strict_anti_alignment",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-12",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_scope": "claim_level",
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ORDERED",
+        "A-AOC-ALPHA-DOM"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_id": "THM-AgonismEndogenisation-gold-11",
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_declaration": "wellDepth_strict_mono_stake",
+      "manuscript_reference": "THM-AgonismEndogenisation-gold-11",
+      "mapping_section": "Gold mapping",
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
       "status": "gold-formal-core"
     },
     {
@@ -4634,7 +5247,7 @@
       "status": "gold-formal-core"
     }
   ],
-  "paper_count": 15,
+  "paper_count": 16,
   "papers": [
     {
       "assumption_tags": [
@@ -4701,6 +5314,133 @@
       ],
       "module": "AMLParadox",
       "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
+      "status": "gold-formal-core"
+    },
+    {
+      "assumption_tags": [
+        "A-AE-DOSE-A-POS",
+        "A-AE-DOSE-C-POS",
+        "A-AE-ENT-QUAD",
+        "A-AE-ENT-RANGE-UNCHECKED",
+        "A-AE-LQ-GAINS",
+        "A-AE-ORDERED",
+        "A-AE-UNCONSTRAINED",
+        "A-AOC-ALPHA-DOM",
+        "A-AOC-SIGMA-POS"
+      ],
+      "canonical_paper": "Companion note in preparation (no manuscript yet): endogenisation of the Gonzalez-Quandt agonism control coefficients from the Axiom of Consent friction functional (papers-official/axiom-of-consent/main_v3_hedged.tex is the upstream source for the functional itself).",
+      "claim_level_assumptions": {
+        "THM-AgonismEndogenisation-gold-1": [
+          "A-AE-ENT-QUAD",
+          "A-AE-ENT-RANGE-UNCHECKED"
+        ],
+        "THM-AgonismEndogenisation-gold-10": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AOC-ALPHA-DOM"
+        ],
+        "THM-AgonismEndogenisation-gold-11": [
+          "A-AE-DOSE-A-POS",
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-ORDERED",
+          "A-AOC-ALPHA-DOM"
+        ],
+        "THM-AgonismEndogenisation-gold-12": [
+          "A-AE-DOSE-A-POS",
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-ORDERED",
+          "A-AOC-ALPHA-DOM",
+          "A-AOC-SIGMA-POS"
+        ],
+        "THM-AgonismEndogenisation-gold-13": [
+          "A-AE-ENT-QUAD",
+          "A-AE-LQ-GAINS",
+          "A-AOC-ALPHA-DOM"
+        ],
+        "THM-AgonismEndogenisation-gold-14": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-LQ-GAINS",
+          "A-AOC-ALPHA-DOM",
+          "A-AOC-SIGMA-POS"
+        ],
+        "THM-AgonismEndogenisation-gold-15": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-LQ-GAINS",
+          "A-AE-UNCONSTRAINED",
+          "A-AOC-ALPHA-DOM",
+          "A-AOC-SIGMA-POS"
+        ],
+        "THM-AgonismEndogenisation-gold-2": [
+          "A-AE-DOSE-A-POS",
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD"
+        ],
+        "THM-AgonismEndogenisation-gold-3": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AOC-ALPHA-DOM"
+        ],
+        "THM-AgonismEndogenisation-gold-4": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-UNCONSTRAINED",
+          "A-AOC-ALPHA-DOM",
+          "A-AOC-SIGMA-POS"
+        ],
+        "THM-AgonismEndogenisation-gold-5": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-UNCONSTRAINED",
+          "A-AOC-ALPHA-DOM",
+          "A-AOC-SIGMA-POS"
+        ],
+        "THM-AgonismEndogenisation-gold-6": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-UNCONSTRAINED",
+          "A-AOC-ALPHA-DOM",
+          "A-AOC-SIGMA-POS"
+        ],
+        "THM-AgonismEndogenisation-gold-7": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-UNCONSTRAINED",
+          "A-AOC-ALPHA-DOM",
+          "A-AOC-SIGMA-POS"
+        ],
+        "THM-AgonismEndogenisation-gold-8": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-UNCONSTRAINED",
+          "A-AOC-ALPHA-DOM",
+          "A-AOC-SIGMA-POS"
+        ],
+        "THM-AgonismEndogenisation-gold-9": [
+          "A-AE-DOSE-C-POS",
+          "A-AE-ENT-QUAD",
+          "A-AE-UNCONSTRAINED",
+          "A-AOC-ALPHA-DOM",
+          "A-AOC-SIGMA-POS"
+        ]
+      },
+      "falsification_boundaries": [
+        "The whole module is conditional on `A-AE-ENT-QUAD`. If entropy does not respond to imposed friction as `eps0 - a*F + c*F^2`, nothing here applies. The quadratic form is what makes the optimum interior and unique; the fact that `sigma` and `alpha` enter only through the common factor `sigma/(1+alpha)` is what makes the optimum invariant. An entropy response in which stakes or alignment enter the SHAPE (not just the SCALE) of the friction cost would destroy the invariance result \u2014 that is the sharpest empirical test of the claim.",
+        "If `c <= 0` the functional is not strictly convex in `F` and `a/(2c)` is not a minimiser (at `c < 0` it is a maximiser; at `c = 0` it is undefined and no interior optimum exists).",
+        "If `a <= 0` the optimal dose is not strictly positive, so the unconstrained optimum leaves the designer's feasible set `F >= 0` and the constrained optimum is the corner `F = 0` \u2014 no friction should be imposed at all.",
+        "If `alpha <= -1`, the Axiom of Consent denominator domain fails and every claim here is void.",
+        "The theorems do not impose `0 <= eps(F)`. Where `eps0 < a^2/(4c)` the modelled entropy at the optimum is negative, so `G` is still well-defined algebra but is no longer interpretable as an Axiom of Consent friction level (`A-AE-ENT-RANGE-UNCHECKED`).",
+        "The identification of `g_A` and `g_C` (`A-AE-LQ-GAINS`) is a bridge posited between two models, not a measured calibration. Nothing here estimates `a` or `c` from data.",
+        "Only the one-step, deterministic part of the Gonzalez-Quandt transition is formalized: the persistence term `f(x_t)` is carried as an arbitrary constant `x0` and the noise term is dropped. Multi-period and stochastic optimality are outside the formalized scope."
+      ],
+      "lean_entrypoints": [
+        "FarzullaProofs/AgonismEndogenisation/Basic.lean"
+      ],
+      "module": "AgonismEndogenisation",
+      "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
       "status": "gold-formal-core"
     },
     {

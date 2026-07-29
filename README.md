@@ -7,7 +7,7 @@
 
 Machine-checked proofs in Lean 4 for results across canonical research papers by [Murad Farzulla](https://orcid.org/0009-0002-7164-8704), plus shared formal scaffolding for empirical-heavy papers. Formalization depth is tiered (Bronze/Silver/Gold) and tracked per paper.
 
-**Current scope:** 15 paper modules and shared `Common/` infrastructure — **246 machine-checked theorems**, ~2,700 lines of Lean, **zero `sorry`, zero custom axioms** (Lean 4 v4.27.0, Mathlib v4.27.0).
+**Current scope:** 16 paper modules and shared `Common/` infrastructure — **261 machine-checked theorems**, ~3,000 lines of Lean, **zero `sorry`, zero custom axioms** (Lean 4 v4.27.0, Mathlib v4.27.0).
 
 ---
 
@@ -25,6 +25,7 @@ Machine-checked proofs in Lean 4 for results across canonical research papers by
 | `AxiomOfConsent` | The Axiom of Consent ([arXiv:2601.06692](https://arxiv.org/abs/2601.06692)) | gold-formal-core | 28 |
 | `ROM` | The Replicator-Optimization Mechanism ([arXiv:2601.06363](https://arxiv.org/abs/2601.06363)) | gold-formal-core | 25 |
 | `RegimeTenure` | When Suppression Fails (ROM legitimacy carve) | gold-formal-core | 16 |
+| `AgonismEndogenisation` | Optimal friction dose (AoC × agonism control, note in preparation) | gold-formal-core | 15 |
 | `ConsensualSovereignty` | Consensual Sovereignty | gold-formal-core | 19 |
 | `ROMEthics` | ROM ethics bridge (welfare/survival) | gold-formal-core | 11 |
 | `IdentityThesis` | Identity is Irreducibly Relational | gold-formal-core | 22 |
@@ -39,7 +40,7 @@ Machine-checked proofs in Lean 4 for results across canonical research papers by
 | `MonographQualia` | Consciousness Monograph (qualia) | gold-formal-core | 11 |
 | `Common` | shared dynamics/transfer/relation infrastructure | — | 23 |
 
-Detailed theorem tables for four representative papers follow; the full claim-by-claim mapping for every module lives in `claims_matrix.json`.
+Detailed theorem tables for six representative papers follow; the full claim-by-claim mapping for every module lives in `claims_matrix.json`.
 
 ### Quantum Oscillatory Sampling (TBI-QM)
 
@@ -128,6 +129,32 @@ The quadratic form F2 is a formal variant only: its original empirical motivatio
 | `burdenL_mono_friction` | Gated statics | Friction raises the gated burden |
 | `tenure_anti_friction_L` | Gated statics | dT/dF < 0 on the coupled burden |
 | `tenure_mono_replenishment_L` | Gated statics | dT/dr > 0 on the coupled burden |
+
+### Optimal Friction Dose (Agonism Endogenisation)
+
+**Paper:** companion note in preparation. Endogenises the free control coefficients of the Gonzalez & Quandt agonism model (team state `x_{t+1} = f(x_t) + g_A F_t - g_C F_t^2 + noise`, interior optimum `F* = g_A/2g_C`) from the Axiom of Consent friction functional, by modelling entropy as a response to imposed friction: `eps(F) = eps_0 - aF + cF^2`.
+
+| Lean theorem | Paper result | Description |
+|---|---|---|
+| `endogenousFriction_eq_friction` | Setup | G is the AoC friction at friction-dependent entropy |
+| `frictionStar_pos` | Setup | Optimal dose is interior to the feasible set F >= 0 |
+| `endogenousFriction_sub_star` | **T1** | Shift identity G(F) - G(F\*) = (sigma c/(1+alpha))(F - F\*)^2 |
+| `endogenousFriction_star_le` | T2 | F\* = a/2c attains a global minimum |
+| `endogenousFriction_star_lt` | **T2** | The minimum is strict: every other dose is worse |
+| `eq_frictionStar_of_forall_le` | T2 | Any global minimiser equals a/2c |
+| `endogenousFriction_argmin_eq_singleton` | T3 | The argmin set is exactly {a/2c} |
+| `endogenousFriction_minimiser_invariant_stakes_alignment` | **T3** | Minimisers coincide across any two (sigma, alpha) |
+| `endogenousFriction_argmin_invariant_stakes_alignment` | **T3** | Argmin-set equality across any two (sigma, alpha) |
+| `wellDepth_eq` | T4 | G(0) - G(F\*) = sigma a^2 / (4c(1+alpha)) |
+| `wellDepth_strict_mono_stake` | **T4** | Well depth strictly increases in stakes |
+| `wellDepth_strict_anti_alignment` | **T4** | Well depth strictly decreases in alignment |
+| `agonismPayoff_eq_neg_endogenousFriction` | T5 | Agonism payoff = negated friction cost |
+| `agonism_optimum_eq_frictionStar` | **T5** | g_A/(2 g_C) reproduces a/2c exactly |
+| `agonismPayoff_le_at_frictionStar` | T5 | F\* maximises the payoff, for any baseline |
+
+The substantive result is the invariance: the optimal DOSE of friction moves with neither stakes nor alignment, while the PENALTY FOR MIS-DOSING moves with both. A stakes-based trigger rule for deliberative procedure is therefore justified not because the optimum shifts with consequence, but because the gain from hitting it is too small at low stakes to repay the procedural overhead. The common factor `sigma/(1+alpha)` cancels in the ratio `g_A/(2 g_C)`, which is the mechanism behind the invariance.
+
+The quadratic entropy response `eps(F) = eps_0 - aF + cF^2` is a **modelling assumption** (`A-AE-ENT-QUAD`), posited rather than derived. Lean verifies the algebra that follows from it and nothing about its empirical adequacy; every theorem in this module is conditional on it, and nothing here estimates `a` or `c` from data. See `ASSUMPTIONS_LEDGER.md` and the module's `PaperMap.md` falsification boundaries.
 
 ### Identity is Irreducibly Relational (Identity Thesis)
 
@@ -228,6 +255,8 @@ FarzullaProofs/
 |   +-- Transfers.lean                      # ROM instantiation of adversarial transfers
 |-- RegimeTenure/
 |   +-- Basic.lean                          # Tenure law for the ROM legitimacy carve: 16 theorems
+|-- AgonismEndogenisation/
+|   +-- Basic.lean                          # Optimal friction dose + agonism-gain correspondence: 15 theorems
 |-- ConsensualSovereignty/
 |   |-- Definitions.lean                    # Consent primitives
 |   |-- Core.lean                           # Core alignment/friction claims

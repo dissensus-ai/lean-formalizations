@@ -106,5 +106,33 @@ This ledger defines reusable assumption tags referenced by `PaperMap.md` files.
 - `A-RT-GATE-LINEAR`: legitimacy gate is linear (`g(L) = 1 - L`).
 - `A-RT-ORDERED`: ordered-parameter witnesses for comparative statics (`F1 < F2`, `r1 < r2`, etc.).
 
+## Agonism Endogenisation tags
+- `A-AE-ENT-QUAD`: **MODELLING ASSUMPTION — NOT VERIFIED BY LEAN.** Entropy responds to
+  imposed friction as `eps(F) = eps0 - a*F + c*F^2` with `a > 0`, `c > 0`, `eps0 >= 0`.
+  Rationale (posited, not derived): imposed friction reduces TASK entropy at first order
+  and raises PROCESS entropy at second order, with no linear process term because at
+  `F = 0` there is no deliberative process to destabilise. Lean checks only the algebra
+  that FOLLOWS from this functional form; it cannot check that real deliberative systems
+  obey it. Every claim in the `AgonismEndogenisation` module is conditional on it. In
+  particular the quadratic form is what makes the optimum interior and unique, and the
+  cancellation of the common factor `sigma/(1+alpha)` is what makes it invariant — a
+  different entropy response would generally destroy both.
+- `A-AE-DOSE-A-POS`: positive first-order task-entropy reduction (`0 < a`).
+- `A-AE-DOSE-C-POS`: positive second-order process-entropy cost (`0 < c`).
+- `A-AE-LQ-GAINS`: the Gonzalez-Quandt linear-quadratic gains are identified with the
+  endogenised coefficients `g_A = sigma*a/(1+alpha)` and `g_C = sigma*c/(1+alpha)`, and
+  their team state is treated as the negated friction cost (sign flip: cost minimised
+  vs good maximised).
+- `A-AE-UNCONSTRAINED`: optimisation ranges over all real `F`, not the designer's
+  feasible set `F >= 0`. Harmless under `A-AE-DOSE-A-POS`/`A-AE-DOSE-C-POS`, since
+  `frictionStar_pos` puts the optimum strictly inside `F > 0`.
+- `A-AE-ENT-RANGE-UNCHECKED`: the Axiom of Consent entropy-domain assumptions
+  (`A-AOC-ENT-NN`, and the paper's `eps` in `[0,1]`) are NOT imposed here. Under
+  `A-AE-ENT-QUAD` the modelled entropy at the optimum is `eps0 - a^2/(4c)`, which is
+  negative whenever `eps0 < a^2/(4c)`. The algebra is unaffected; the reading of `G` as
+  an Axiom-of-Consent friction level is not valid on that region.
+- `A-AE-ORDERED`: ordered-parameter witnesses for comparative statics
+  (`sigma1 < sigma2`, `alpha1 < alpha2`).
+
 ## Reading rule
 A theorem claim is valid only under the tags listed for that claim in its `PaperMap.md` mapping.
