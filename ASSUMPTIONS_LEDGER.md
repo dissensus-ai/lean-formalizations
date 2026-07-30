@@ -117,6 +117,56 @@ This ledger defines reusable assumption tags referenced by `PaperMap.md` files.
   particular the quadratic form is what makes the optimum interior and unique, and the
   cancellation of the common factor `sigma/(1+alpha)` is what makes it invariant — a
   different entropy response would generally destroy both.
+- `A-AE-ENT-BRIDGE`: **MODELLING ASSUMPTION — NOT VERIFIED BY LEAN, AND UNVERIFIABLE BY
+  LEAN.** The `eps` of the Axiom of Consent friction functional is identified with (or
+  taken to be a monotone transform of) the entropy quantity on which imposed agonistic
+  friction acts in the Gonzalez-Quandt model. This is the substitution that produces
+  every result in the `AgonismEndogenisation` module, and it is not licensed by either
+  source. The two frameworks use "entropy" for different objects:
+  - **AoC `eps`.** `axiom-of-consent/sections/02_axiom.tex` line 123 gives the range
+    (`eps(d,t) in [0,1]`, "the information entropy"); line 142 gives the substance:
+    "**Entropy ($\varepsilon$)** captures information loss in the consent-holding
+    relationship---the proportion of affected parties' preferences that the
+    consent-holder does not know or cannot implement." It is a property of a DELEGATION
+    RELATION over a set `S_d` of affected parties.
+  - **Gonzalez-Quandt entropy.** Two distinct components of their team-state vector
+    `x_t` (their Eq 11): `H_t = H(Y | Gamma_t)` (Eq 12), task entropy — unresolved
+    uncertainty over the live hypothesis space for a TARGET VARIABLE `Y`, conditional on
+    the public team record `Gamma_t`; and `C_t = H(Z_t | Z_{t-1},...,Z_{t-p})` (Eq 15),
+    process entropy over the team's coordination state `Z_t`. Imposed friction is
+    posited to reduce the first and raise the second.
+
+  Four distinct gaps, none of which Lean can close:
+  1. **Different domains.** AoC's `eps` ranges over the PREFERENCES of affected parties;
+     `H_t` ranges over the VALUE OF A TARGET VARIABLE `Y`. Not knowing what people want
+     and not knowing what the world is are different ignorances, and nothing in either
+     source connects them.
+  2. **Different levels.** AoC's `eps` is an aggregate over a set of affected parties
+     (`S_d`), arguably population-level; `H_t` is the entropy of a single random
+     variable, and the disagreement term that carries the interaction (`D_t =
+     JSD(p_t^H, p_t^A)`, Eq 13) is explicitly DYADIC — one human posterior, one AI
+     posterior. Coordination can fail among agents who are all pairwise well aligned,
+     and a dyadic entropy cannot represent that failure. Collapsing the population-level
+     object into a dyadic one discards exactly the system-level dispersion the AoC
+     quantity is meant to carry.
+  3. **Different roles, hence different causal direction.** In AoC, `eps` is a STATE
+     PROPERTY that friction REFLECTS: `F` is emergent, and `eps` is one of its
+     arguments. In Gonzalez-Quandt, entropy is what imposed friction is designed to ACT
+     ON: `F_t` is a control input and `H_t`, `C_t` are what it moves. `entropy` in this
+     module writes `eps` as a FUNCTION OF `F`, which requires reading the AoC argument
+     as a response variable. That inverts the AoC direction of dependence.
+  4. **Two of their coordinates collapsed into one of ours.** `entropy` puts their task
+     entropy in the linear term (`-a*F`) and their process entropy in the quadratic term
+     (`+c*F^2`), so the single scalar `eps` simultaneously carries `H_t` and `C_t` —
+     which are separate components of `x_t` with, in their own words, "different
+     normative valences". The aggregation weight is unstated and unidentified.
+
+  Distinct from `A-AE-ENT-RANGE-UNCHECKED`: that tag concerns whether the VALUE of `eps`
+  stays inside the interpretable range; this tag concerns whether the OBJECT is the same
+  thing at all. A model could satisfy either while violating the other. Lean checks the
+  algebra downstream of the substitution and says nothing about the substitution itself.
+  Every claim in the `AgonismEndogenisation` module is conditional on this tag exactly as
+  much as on `A-AE-ENT-QUAD`.
 - `A-AE-DOSE-A-POS`: positive first-order task-entropy reduction (`0 < a`).
 - `A-AE-DOSE-C-POS`: positive second-order process-entropy cost (`0 < c`).
 - `A-AE-LQ-GAINS`: the Gonzalez-Quandt linear-quadratic gains are identified with the
@@ -130,7 +180,9 @@ This ledger defines reusable assumption tags referenced by `PaperMap.md` files.
   (`A-AOC-ENT-NN`, and the paper's `eps` in `[0,1]`) are NOT imposed here. Under
   `A-AE-ENT-QUAD` the modelled entropy at the optimum is `eps0 - a^2/(4c)`, which is
   negative whenever `eps0 < a^2/(4c)`. The algebra is unaffected; the reading of `G` as
-  an Axiom-of-Consent friction level is not valid on that region.
+  an Axiom-of-Consent friction level is not valid on that region. This is a claim about
+  the VALUE of `eps`; for whether the OBJECT is the same across the two frameworks see
+  `A-AE-ENT-BRIDGE`, which is independent of it.
 - `A-AE-ORDERED`: ordered-parameter witnesses for comparative statics
   (`sigma1 < sigma2`, `alpha1 < alpha2`).
 

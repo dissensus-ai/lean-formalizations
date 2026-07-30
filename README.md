@@ -154,7 +154,12 @@ The quadratic form F2 is a formal variant only: its original empirical motivatio
 
 The substantive result is the invariance: the optimal DOSE of friction moves with neither stakes nor alignment, while the PENALTY FOR MIS-DOSING moves with both. A stakes-based trigger rule for deliberative procedure is therefore justified not because the optimum shifts with consequence, but because the gain from hitting it is too small at low stakes to repay the procedural overhead. The common factor `sigma/(1+alpha)` cancels in the ratio `g_A/(2 g_C)`, which is the mechanism behind the invariance.
 
-The quadratic entropy response `eps(F) = eps_0 - aF + cF^2` is a **modelling assumption** (`A-AE-ENT-QUAD`), posited rather than derived. Lean verifies the algebra that follows from it and nothing about its empirical adequacy; every theorem in this module is conditional on it, and nothing here estimates `a` or `c` from data. See `ASSUMPTIONS_LEDGER.md` and the module's `PaperMap.md` falsification boundaries.
+Two **modelling assumptions**, neither verified nor verifiable by Lean, carry every theorem in this module.
+
+- `A-AE-ENT-BRIDGE` — the **entropy bridge**, and the binding one. The `eps` of the Axiom of Consent functional is the proportion of affected parties' *preferences* the consent-holder does not know; the entropy that imposed agonistic friction acts on in Gonzalez & Quandt is *task* entropy over a target variable (`H_t = H(Y | Gamma_t)`, their Eq 12) and *process* entropy over the coordination state (`C_t`, their Eq 15). Identifying those objects is what licenses the substitution, and it is posited by neither source. The domains differ, the levels differ (population-level vs. dyadic human/AI posteriors), the causal direction differs (`eps` is a state property friction *reflects*; theirs is what friction *acts on*), and `eps(F)` collapses two of their state coordinates into one scalar.
+- `A-AE-ENT-QUAD` — the quadratic *form* `eps(F) = eps_0 - aF + cF^2`, posited rather than derived.
+
+Lean verifies the algebra that follows from both and nothing about their adequacy; nothing here estimates `a` or `c` from data. See `ASSUMPTIONS_LEDGER.md` and the module's `PaperMap.md` falsification boundaries.
 
 ### Identity is Irreducibly Relational (Identity Thesis)
 
