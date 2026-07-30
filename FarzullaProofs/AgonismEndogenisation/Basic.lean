@@ -110,6 +110,18 @@ noncomputable def frictionStar (a c : ℝ) : ℝ := a / (2 * c)
 gain from dosing correctly rather than not deliberating at all. -/
 noncomputable def wellDepth (σ α a c : ℝ) : ℝ := σ * a ^ 2 / (4 * c * (1 + α))
 
+/-- The DERIVED STAKES THRESHOLD `σ_threshold = 4hc(1+α)/a²`: the level of stakes
+at which the well depth exactly repays a fixed activation overhead `h`.
+
+`h > 0` is the procedural cost of running the agonistic process AT ALL, as
+distinct from the cost of the dose chosen — the latter is already inside `G` via
+the `+cF²` term. Treating it as an additive constant independent of `σ`, `α`, `a`
+and `c` is itself a modelling choice (`A-AE-OVERHEAD-POS`,
+`A-AE-OVERHEAD-FIXED`), and a consequential one: if the overhead scaled with
+stakes, `σ` would cancel out of `D > h` and there would be no stakes threshold at
+all. -/
+noncomputable def stakeThreshold (α a c h : ℝ) : ℝ := 4 * h * c * (1 + α) / a ^ 2
+
 /-- The Gonzalez–Quandt linear-quadratic team-state payoff
 `x(F) = x₀ + g_A·F - g_C·F²`. Their state is a GOOD: this is MAXIMISED. -/
 def agonismPayoff (x₀ gA gC F : ℝ) : ℝ := x₀ + gA * F - gC * F ^ 2
@@ -348,5 +360,168 @@ theorem agonismPayoff_le_at_frictionStar {σ α c : ℝ}
   have hnn : 0 ≤ σ * c / (1 + α) * (F - frictionStar a c) ^ 2 :=
     mul_nonneg hk.le (sq_nonneg _)
   linarith
+
+/-! ## T6–T8: the activation-overhead threshold
+
+Gonzalez & Quandt fire agonism when the decision is "sufficiently consequential":
+their trigger requires `K_t > K̄` on a consequence level `K_t` (their Eq 20). They
+give no argument for why a threshold in CONSEQUENCE is the right rule, and after
+T3 the obvious argument is unavailable — the optimal dose does not move with
+stakes, so "higher stakes, more friction" is false in this model.
+
+This section supplies the missing argument. Let `h` be a fixed activation
+overhead: the procedural cost of running the agonistic process at all, incurred
+on activation, additive, and independent of `σ` and `α` (`A-AE-OVERHEAD-POS`,
+`A-AE-OVERHEAD-FIXED`). The gross gain from moving from `F = 0` to `F = F*` is the
+well depth `D = σa²/(4c(1+α))` (T4). Activation is warranted exactly when
+`D > h`; and because `D` is strictly increasing and LINEAR in `σ` while `F*` does
+not move at all, that inequality is EQUIVALENT to a threshold in stakes,
+
+  `σ > σ_threshold = 4hc(1+α)/a²`.
+
+So the trigger rule is not "deliberate more when stakes are high" — the dose
+never moves. It is "deliberate AT ALL only when stakes are high enough for the
+invariant dose to repay its fixed overhead". The threshold is a derived object,
+not a posited one, and its comparative statics (T8) are predictions: better-aligned
+teams and costlier procedures need higher stakes before deliberation pays. -/
+
+/-- THM-AgonismEndogenisation-gold-16 (T6): activation is warranted — the gross
+gain from moving from `F = 0` to `F = F*` exceeds the activation overhead — iff
+the closed-form well depth exceeds `h`. Stated on the primitive functional `G` so
+that "warranted" is not defined into existence; the content is T4's identity in
+threshold form.
+Conditional on `A-AE-ENT-QUAD` (quadratic form) AND `A-AE-ENT-BRIDGE`
+(the two frameworks' "entropy" are the same object) — neither verified by Lean. -/
+theorem activation_warranted_iff_wellDepth_gt_overhead {α c : ℝ}
+    (hα : -1 < α) (hc : 0 < c) (σ ε₀ a h : ℝ) :
+    0 < (endogenousFriction σ α ε₀ a c 0
+          - endogenousFriction σ α ε₀ a c (frictionStar a c)) - h
+      ↔ h < wellDepth σ α a c := by
+  rw [wellDepth_eq hα hc σ ε₀ a, sub_pos]
+
+/-- THM-AgonismEndogenisation-gold-17 (T7): THE DERIVED STAKES THRESHOLD. For
+`a ≠ 0`, the well depth repays the overhead iff stakes exceed
+`σ_threshold = 4hc(1+α)/a²`. This is the substantive result of the section: a
+threshold rule in CONSEQUENCE is derived, not posited, from an invariant optimum
+plus a fixed activation cost.
+
+Note what is NOT assumed: the equivalence holds for every real `σ` and `h`,
+including `h ≤ 0`. `h > 0` is not needed for the algebra — it is needed for the
+threshold to be a binding one (`stakeThreshold_pos`) and for the comparative
+statics in `α` (`stakeThreshold_strict_mono_alignment`).
+Conditional on `A-AE-ENT-QUAD` (quadratic form) AND `A-AE-ENT-BRIDGE`
+(the two frameworks' "entropy" are the same object) — neither verified by Lean. -/
+theorem wellDepth_gt_overhead_iff_stake_gt_threshold {α a c : ℝ}
+    (hα : -1 < α) (ha : a ≠ 0) (hc : 0 < c) (σ h : ℝ) :
+    h < wellDepth σ α a c ↔ stakeThreshold α a c h < σ := by
+  have hα' : (0 : ℝ) < 1 + α := by linarith
+  have hsq : (0 : ℝ) < a ^ 2 := lt_of_le_of_ne (sq_nonneg a) (Ne.symm (pow_ne_zero 2 ha))
+  have hden : (0 : ℝ) < 4 * c * (1 + α) := mul_pos (by linarith) hα'
+  unfold wellDepth stakeThreshold
+  rw [lt_div_iff₀ hden, div_lt_iff₀ hsq]
+  constructor <;> intro hx <;> nlinarith [hx]
+
+/-- THM-AgonismEndogenisation-gold-18 (T7, on the primitive): the same threshold
+stated directly against `G`. Activation of the agonistic process repays its fixed
+overhead iff stakes exceed the derived threshold.
+Conditional on `A-AE-ENT-QUAD` (quadratic form) AND `A-AE-ENT-BRIDGE`
+(the two frameworks' "entropy" are the same object) — neither verified by Lean. -/
+theorem activation_warranted_iff_stake_gt_threshold {α a c : ℝ}
+    (hα : -1 < α) (ha : a ≠ 0) (hc : 0 < c) (σ ε₀ h : ℝ) :
+    0 < (endogenousFriction σ α ε₀ a c 0
+          - endogenousFriction σ α ε₀ a c (frictionStar a c)) - h
+      ↔ stakeThreshold α a c h < σ :=
+  (activation_warranted_iff_wellDepth_gt_overhead hα hc σ ε₀ a h).trans
+    (wellDepth_gt_overhead_iff_stake_gt_threshold hα ha hc σ h)
+
+/-- THM-AgonismEndogenisation-gold-19: the threshold is strictly positive, so it
+BINDS — there is a non-empty band of positive stakes `0 < σ ≤ σ_threshold` on
+which activation is not warranted even though the optimal dose is unchanged and
+still strictly positive. Without this the derivation would be vacuous: a
+threshold at or below zero is not a trigger rule.
+Conditional on `A-AE-ENT-QUAD` (quadratic form) AND `A-AE-ENT-BRIDGE`
+(the two frameworks' "entropy" are the same object) — neither verified by Lean. -/
+theorem stakeThreshold_pos {α a c h : ℝ}
+    (hα : -1 < α) (hh : 0 < h) (ha : a ≠ 0) (hc : 0 < c) :
+    0 < stakeThreshold α a c h := by
+  have hsq : (0 : ℝ) < a ^ 2 := lt_of_le_of_ne (sq_nonneg a) (Ne.symm (pow_ne_zero 2 ha))
+  unfold stakeThreshold
+  exact div_pos
+    (mul_pos (mul_pos (by linarith : (0 : ℝ) < 4 * h) hc) (by linarith : (0 : ℝ) < 1 + α)) hsq
+
+/-- THM-AgonismEndogenisation-gold-20 (T8, in `h`): the threshold is STRICTLY
+INCREASING in the activation overhead. Costlier procedure means deliberation has
+to wait for higher stakes. Holds for every real `h₁ < h₂`; `h > 0` is not needed.
+Conditional on `A-AE-ENT-QUAD` (quadratic form) AND `A-AE-ENT-BRIDGE`
+(the two frameworks' "entropy" are the same object) — neither verified by Lean. -/
+theorem stakeThreshold_strict_mono_overhead {α a c h₁ h₂ : ℝ}
+    (hα : -1 < α) (ha : a ≠ 0) (hc : 0 < c) (hlt : h₁ < h₂) :
+    stakeThreshold α a c h₁ < stakeThreshold α a c h₂ := by
+  have hα' : (0 : ℝ) < 1 + α := by linarith
+  have hsq : (0 : ℝ) < a ^ 2 := lt_of_le_of_ne (sq_nonneg a) (Ne.symm (pow_ne_zero 2 ha))
+  unfold stakeThreshold
+  apply div_lt_div_of_pos_right _ hsq
+  nlinarith [mul_pos (mul_pos (sub_pos.mpr hlt) hc) hα']
+
+/-- THM-AgonismEndogenisation-gold-21 (T8, in `α`): the threshold is STRICTLY
+INCREASING in alignment. Better-aligned teams need higher stakes before
+deliberation repays its overhead — the mirror of
+`wellDepth_strict_anti_alignment`, which says they have less to gain. This is the
+one monotonicity that genuinely needs `h > 0`: at `h = 0` the threshold is
+identically zero and alignment moves nothing.
+
+Unlike every other alignment statement in this module, `A-AOC-ALPHA-DOM`
+(`-1 < α`) is deliberately NOT assumed, because it is not needed: `σ_threshold`
+is linear in `α`, the `1 + α` factor having moved to the numerator, so the
+singularity that forces the domain restriction on `G` and on `wellDepth` is absent
+here. Contrast `stakeThreshold_strict_mono_overhead`, which does need it. The
+restriction remains necessary to READ the result as an Axiom-of-Consent claim.
+Conditional on `A-AE-ENT-QUAD` (quadratic form) AND `A-AE-ENT-BRIDGE`
+(the two frameworks' "entropy" are the same object) — neither verified by Lean. -/
+theorem stakeThreshold_strict_mono_alignment {α₁ α₂ a c h : ℝ}
+    (hh : 0 < h) (ha : a ≠ 0) (hc : 0 < c) (hlt : α₁ < α₂) :
+    stakeThreshold α₁ a c h < stakeThreshold α₂ a c h := by
+  have hsq : (0 : ℝ) < a ^ 2 := lt_of_le_of_ne (sq_nonneg a) (Ne.symm (pow_ne_zero 2 ha))
+  unfold stakeThreshold
+  apply div_lt_div_of_pos_right _ hsq
+  nlinarith [mul_pos (mul_pos hh hc) (sub_pos.mpr hlt)]
+
+/-- THM-AgonismEndogenisation-gold-22: reparametrisation.
+`σ_threshold = 4h(1+α)/(a²/c)` — the entropy-response parameters `a` and `c`
+enter the threshold only through the single ratio `a²/c`, which is the object the
+next theorem is monotone in. -/
+theorem stakeThreshold_eq_div_ratio {α a c h : ℝ} (ha : a ≠ 0) (hc : 0 < c) :
+    stakeThreshold α a c h = 4 * h * (1 + α) / (a ^ 2 / c) := by
+  have hsq : a ^ 2 ≠ 0 := pow_ne_zero 2 ha
+  have hc' : c ≠ 0 := ne_of_gt hc
+  unfold stakeThreshold
+  rw [div_div_eq_mul_div]
+  ring
+
+/-- THM-AgonismEndogenisation-gold-23 (T8, in `a²/c`): the threshold is STRICTLY
+DECREASING in `a²/c`, the responsiveness of the entropy well. A deliberative
+process whose first-order entropy gain is larger, or whose second-order process
+cost is smaller, pays for itself at LOWER stakes. `a₂ ≠ 0` is not assumed: it
+follows from `a₁ ≠ 0` and the ratio ordering.
+Conditional on `A-AE-ENT-QUAD` (quadratic form) AND `A-AE-ENT-BRIDGE`
+(the two frameworks' "entropy" are the same object) — neither verified by Lean. -/
+theorem stakeThreshold_strict_anti_ratio {α a₁ c₁ a₂ c₂ h : ℝ}
+    (hα : -1 < α) (hh : 0 < h) (ha₁ : a₁ ≠ 0) (hc₁ : 0 < c₁) (hc₂ : 0 < c₂)
+    (hratio : a₁ ^ 2 / c₁ < a₂ ^ 2 / c₂) :
+    stakeThreshold α a₂ c₂ h < stakeThreshold α a₁ c₁ h := by
+  have hα' : (0 : ℝ) < 1 + α := by linarith
+  have hsq₁ : (0 : ℝ) < a₁ ^ 2 := lt_of_le_of_ne (sq_nonneg a₁) (Ne.symm (pow_ne_zero 2 ha₁))
+  have hk₁ : (0 : ℝ) < a₁ ^ 2 / c₁ := div_pos hsq₁ hc₁
+  have hk₂ : (0 : ℝ) < a₂ ^ 2 / c₂ := lt_trans hk₁ hratio
+  have hsq₂ : (0 : ℝ) < a₂ ^ 2 := by
+    rw [lt_div_iff₀ hc₂] at hk₂
+    linarith
+  have ha₂ : a₂ ≠ 0 := by
+    intro h0
+    rw [h0] at hsq₂
+    simp at hsq₂
+  have hnum : (0 : ℝ) < 4 * h * (1 + α) := mul_pos (by linarith) hα'
+  rw [stakeThreshold_eq_div_ratio ha₂ hc₂, stakeThreshold_eq_div_ratio ha₁ hc₁]
+  exact div_lt_div_of_pos_left hnum hk₁ hratio
 
 end FarzullaProofs.AgonismEndogenisation

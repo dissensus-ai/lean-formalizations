@@ -184,7 +184,33 @@ This ledger defines reusable assumption tags referenced by `PaperMap.md` files.
   the VALUE of `eps`; for whether the OBJECT is the same across the two frameworks see
   `A-AE-ENT-BRIDGE`, which is independent of it.
 - `A-AE-ORDERED`: ordered-parameter witnesses for comparative statics
-  (`sigma1 < sigma2`, `alpha1 < alpha2`).
+  (`sigma1 < sigma2`, `alpha1 < alpha2`, `h1 < h2`, `a1^2/c1 < a2^2/c2`).
+- `A-AE-OVERHEAD-POS`: positive activation overhead (`0 < h`). Needed for the
+  threshold to BIND (`stakeThreshold_pos`) and for the alignment comparative static
+  (`stakeThreshold_strict_mono_alignment`); the threshold EQUIVALENCE itself
+  (`wellDepth_gt_overhead_iff_stake_gt_threshold`) holds for every real `h`. At
+  `h <= 0` there is no activation decision to make: the procedure is free or
+  self-financing and should always be run, so no trigger rule is derivable.
+- `A-AE-OVERHEAD-FIXED`: **MODELLING ASSUMPTION — NOT VERIFIED BY LEAN.** The
+  activation overhead is an ADDITIVE CONSTANT `h`, incurred on activation, and
+  independent of stakes `sigma`, alignment `alpha`, the entropy-response parameters
+  `a`, `c`, and the dose `F` actually chosen. Two parts, both posited:
+  (i) *Additive and separate from the dose cost.* The cost of the dose is already
+      inside `G` through the `+c*F^2` term; `h` is a distinct fixed cost of running
+      the process at all (convening, recording, adjudicating). If the true cost were
+      wholly proportional to `F`, it would be absorbed into `a` and no separate
+      activation decision would exist.
+  (ii) *Independent of `sigma`.* This is what makes the derived STAKES threshold
+      exist, and it is the sharpest falsification point of T6-T8. If the overhead
+      scaled with stakes, `h = h0*sigma` with `sigma > 0`, then
+      `D > h` becomes `a^2/(4c(1+alpha)) > h0`, from which `sigma` has cancelled
+      entirely: the activation condition would be a condition on the ENTROPY
+      RESPONSE and alignment, with no stakes threshold at all, and the Gonzalez-Quandt
+      trigger on the consequence level `K_t` would remain unmotivated. Plausible
+      readings of procedural cost do scale with stakes (more parties consulted,
+      more adjudication, higher documentation standards), so this is a substantive
+      commitment and not a harmless normalisation. Lean checks the algebra under the
+      fixed-cost reading and cannot check the reading.
 
 ## Reading rule
 A theorem claim is valid only under the tags listed for that claim in its `PaperMap.md` mapping.

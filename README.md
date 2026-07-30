@@ -7,7 +7,7 @@
 
 Machine-checked proofs in Lean 4 for results across canonical research papers by [Murad Farzulla](https://orcid.org/0009-0002-7164-8704), plus shared formal scaffolding for empirical-heavy papers. Formalization depth is tiered (Bronze/Silver/Gold) and tracked per paper.
 
-**Current scope:** 16 paper modules and shared `Common/` infrastructure — **261 machine-checked theorems**, ~3,000 lines of Lean, **zero `sorry`, zero custom axioms** (Lean 4 v4.27.0, Mathlib v4.27.0).
+**Current scope:** 16 paper modules and shared `Common/` infrastructure — **269 machine-checked theorems**, ~3,000 lines of Lean, **zero `sorry`, zero custom axioms** (Lean 4 v4.27.0, Mathlib v4.27.0).
 
 ---
 
@@ -25,7 +25,7 @@ Machine-checked proofs in Lean 4 for results across canonical research papers by
 | `AxiomOfConsent` | The Axiom of Consent ([arXiv:2601.06692](https://arxiv.org/abs/2601.06692)) | gold-formal-core | 28 |
 | `ROM` | The Replicator-Optimization Mechanism ([arXiv:2601.06363](https://arxiv.org/abs/2601.06363)) | gold-formal-core | 25 |
 | `RegimeTenure` | When Suppression Fails (ROM legitimacy carve) | gold-formal-core | 16 |
-| `AgonismEndogenisation` | Optimal friction dose (AoC × agonism control, note in preparation) | gold-formal-core | 15 |
+| `AgonismEndogenisation` | Optimal friction dose (AoC × agonism control, note in preparation) | gold-formal-core | 23 |
 | `ConsensualSovereignty` | Consensual Sovereignty | gold-formal-core | 19 |
 | `ROMEthics` | ROM ethics bridge (welfare/survival) | gold-formal-core | 11 |
 | `IdentityThesis` | Identity is Irreducibly Relational | gold-formal-core | 22 |
@@ -151,8 +151,18 @@ The quadratic form F2 is a formal variant only: its original empirical motivatio
 | `agonismPayoff_eq_neg_endogenousFriction` | T5 | Agonism payoff = negated friction cost |
 | `agonism_optimum_eq_frictionStar` | **T5** | g_A/(2 g_C) reproduces a/2c exactly |
 | `agonismPayoff_le_at_frictionStar` | T5 | F\* maximises the payoff, for any baseline |
+| `activation_warranted_iff_wellDepth_gt_overhead` | T6 | Activation repays overhead iff well depth exceeds h |
+| `wellDepth_gt_overhead_iff_stake_gt_threshold` | **T7** | Derived stakes threshold: D > h iff sigma > 4hc(1+alpha)/a^2 |
+| `activation_warranted_iff_stake_gt_threshold` | T7 | Same threshold, stated against the primitive G |
+| `stakeThreshold_pos` | T7 | The threshold binds: a non-empty band of stakes is excluded |
+| `stakeThreshold_strict_mono_overhead` | T8 | Threshold strictly increases in the overhead h |
+| `stakeThreshold_strict_mono_alignment` | T8 | Threshold strictly increases in alignment |
+| `stakeThreshold_eq_div_ratio` | T8 | a and c enter only through the ratio a^2/c |
+| `stakeThreshold_strict_anti_ratio` | **T8** | Threshold strictly decreases in a^2/c |
 
-The substantive result is the invariance: the optimal DOSE of friction moves with neither stakes nor alignment, while the PENALTY FOR MIS-DOSING moves with both. A stakes-based trigger rule for deliberative procedure is therefore justified not because the optimum shifts with consequence, but because the gain from hitting it is too small at low stakes to repay the procedural overhead. The common factor `sigma/(1+alpha)` cancels in the ratio `g_A/(2 g_C)`, which is the mechanism behind the invariance.
+The substantive result is the invariance: the optimal DOSE of friction moves with neither stakes nor alignment, while the PENALTY FOR MIS-DOSING moves with both. The common factor `sigma/(1+alpha)` cancels in the ratio `g_A/(2 g_C)`, which is the mechanism behind the invariance.
+
+T6-T8 close the argument that follows from this. Gonzalez & Quandt trigger agonism when the consequence level clears a threshold (their Eq 20) but give no reason why a threshold in consequence is the right rule -- and after the invariance result the obvious reason is unavailable, since the dose does not move with stakes. With a fixed activation overhead `h > 0`, the reason is that the optimum does not move but the GAIN from reaching it does: `D > h` is *equivalent* to `sigma > 4hc(1+alpha)/a^2`, so the stakes threshold is derived rather than posited. Its comparative statics are predictions: better-aligned teams and costlier procedures need higher stakes before deliberating pays, and a more responsive entropy well (`a^2/c`) lowers the bar. The `sigma`-independence of `h` is what makes the threshold exist at all (`A-AE-OVERHEAD-FIXED`); if the overhead scaled with stakes, `sigma` would cancel and no stakes threshold would remain.
 
 Two **modelling assumptions**, neither verified nor verifiable by Lean, carry every theorem in this module.
 
@@ -261,7 +271,7 @@ FarzullaProofs/
 |-- RegimeTenure/
 |   +-- Basic.lean                          # Tenure law for the ROM legitimacy carve: 16 theorems
 |-- AgonismEndogenisation/
-|   +-- Basic.lean                          # Optimal friction dose + agonism-gain correspondence: 15 theorems
+|   +-- Basic.lean                          # Optimal friction dose, agonism-gain correspondence, activation threshold: 23 theorems
 |-- ConsensualSovereignty/
 |   |-- Definitions.lean                    # Consent primitives
 |   |-- Core.lean                           # Core alignment/friction claims
