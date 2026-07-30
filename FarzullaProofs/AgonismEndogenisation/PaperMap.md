@@ -99,4 +99,4 @@
 - `stakeThreshold_strict_mono_alignment` does not assume `A-AOC-ALPHA-DOM`; it is true for all real `alpha1 < alpha2`, because `1 + alpha` sits in the numerator of the threshold and the `G`-singularity has cancelled. The domain restriction is still required to read the statement as an Axiom of Consent claim.
 
 ## Status
-- gold-formal-core
+- gold-formal-core-prospective

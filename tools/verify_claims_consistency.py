@@ -8,11 +8,16 @@ from typing import Dict, List, Tuple
 ROOT = Path(__file__).resolve().parents[1]
 COVERAGE = ROOT / "coverage.json"
 CLAIMS = ROOT / "claims_matrix.json"
+README = ROOT / "README.md"
 PAPERMAP_ROOT = ROOT / "FarzullaProofs"
 DEFAULT_REPORT = ROOT / "reports" / "paper_verification_report.md"
 
 HEAD_RE = re.compile(r"^##\s+(.*)$")
 BULLET_RE = re.compile(r"^-\s+(.*)$")
+# Coverage-table row in the root README: | `Module` | paper | status | theorems |
+# The trailing theorem count is what distinguishes these from the per-module
+# theorem tables, whose third column is prose.
+README_ROW_RE = re.compile(r"^\|\s*`([A-Za-z0-9_]+)`\s*\|[^|]*\|\s*([^|]+?)\s*\|\s*\d+\s*\|$")
 
 
 def parse_sections(text: str) -> Dict[str, List[str]]:
@@ -50,6 +55,18 @@ def papermap_status(module: str) -> str:
     return ""
 
 
+def readme_statuses() -> Dict[str, str]:
+    """Statuses declared in the root README coverage table, keyed by module."""
+    if not README.exists():
+        return {}
+    out: Dict[str, str] = {}
+    for line in README.read_text(encoding="utf-8").splitlines():
+        m = README_ROW_RE.match(line.rstrip())
+        if m:
+            out.setdefault(m.group(1), m.group(2).strip())
+    return out
+
+
 def severity(flag: bool) -> str:
     return "FAIL" if flag else "PASS"
 
@@ -64,6 +81,7 @@ def main() -> int:
 
     cov_by_module = {p["module"]: p["status"] for p in cov["papers"]}
     cm_papers = {p["module"]: p for p in cm["papers"]}
+    readme_by_module = readme_statuses()
 
     modules = sorted(set(cov_by_module) | set(cm_papers))
     rows = []
@@ -73,8 +91,11 @@ def main() -> int:
         cov_status = cov_by_module.get(module, "")
         cm_status = cm_papers.get(module, {}).get("status", "")
         pm_status = papermap_status(module)
+        rm_status = readme_by_module.get(module, "")
 
-        status_mismatch = not (cov_status == cm_status == pm_status and cov_status != "")
+        status_mismatch = not (
+            cov_status == cm_status == pm_status == rm_status and cov_status != ""
+        )
 
         claims = [c for c in cm["claims"] if c["module"] == module]
         claim_count = len(claims)
@@ -114,6 +135,7 @@ def main() -> int:
                 "coverage_status": cov_status,
                 "claims_status": cm_status,
                 "papermap_status": pm_status,
+                "readme_status": rm_status,
                 "claim_count": claim_count,
                 "transfer_claims": len(transfer_claims),
                 "gold_claims": len(gold_claims),
@@ -140,11 +162,12 @@ def main() -> int:
     lines.append("")
     lines.append("## Per-paper checks")
     lines.append("")
-    lines.append("| Module | Coverage | Claims | PaperMap | Claims | Gold | Transfer | Tags | Missing CL | Status Sync | Gold Tags | Silver Tags | Transfer Tags | Claim-level | Result |")
-    lines.append("|---|---|---|---|---:|---:|---:|---:|---:|---|---|---|---|---|---|")
+    lines.append("| Module | Coverage | Claims | PaperMap | README | Claims | Gold | Transfer | Tags | Missing CL | Status Sync | Gold Tags | Silver Tags | Transfer Tags | Claim-level | Result |")
+    lines.append("|---|---|---|---|---|---:|---:|---:|---:|---:|---|---|---|---|---|---|")
     for r in rows:
         lines.append(
             f"| {r['module']} | {r['coverage_status']} | {r['claims_status']} | {r['papermap_status']} | "
+            f"{r['readme_status'] or '(absent)'} | "
             f"{r['claim_count']} | {r['gold_claims']} | {r['transfer_claims']} | {r['assumption_tags']} | "
             f"{r['claim_level_missing']} | {r['status_check']} | {r['gold_tag_check']} | "
             f"{r['silver_tag_check']} | {r['transfer_tag_check']} | {r['claim_level_check']} | {r['module_result']} |"
@@ -153,7 +176,9 @@ def main() -> int:
     lines.append("")
     lines.append("## Rules")
     lines.append("")
-    lines.append("- `Status Sync`: `coverage.json`, `claims_matrix.json`, and `PaperMap.md` statuses must match.")
+    lines.append("- `Status Sync`: `coverage.json`, `claims_matrix.json`, `PaperMap.md`, and the root `README.md` coverage table must all carry the same status.")
+    lines.append("  Scope: checked for modules tracked in `coverage.json`/`claims_matrix.json` only, so README rows for untracked shared infrastructure (`Common`) are ignored.")
+    lines.append("  A `-prospective` suffix marks a formalization-first module with no manuscript yet; it keeps its tier's gates, because the gold/silver rules key on substrings.")
     lines.append("- `Gold Tags`: modules with `gold` status must expose non-empty assumption tags.")
     lines.append("- `Silver Tags`: modules with `silver` status must expose non-empty assumption tags.")
     lines.append("- `Transfer Tags`: modules with transfer mappings must expose assumption tags in matrix.")

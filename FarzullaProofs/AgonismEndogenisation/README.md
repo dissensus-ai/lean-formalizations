@@ -80,3 +80,19 @@ Tiered depth policy:
 - Bronze: definitions + 2+ checked claims
 - Silver: core theorem family
 - Gold: near-parity for formal core
+
+Status (`gold-formal-core-prospective`):
+- The depth bar for gold is met — the formal core is complete and closed under its
+  own assumptions — but the `-prospective` suffix records that this module is
+  formalization-FIRST. There is no manuscript, so there is no formal core for the
+  proofs to be at near-parity WITH; the tier describes the Lean, not coverage of a
+  paper. The upstream reference in `PaperMap.md` is the source of the FUNCTIONAL
+  (`AxiomOfConsent`), not a manuscript of these results.
+- The suffix does not relax any gate. `tools/verify_claims_consistency.py` keys its
+  gold rules on the substring `gold`, so claim-level assumption tags remain required
+  on all 23 gold claims — which is the point, since `A-AE-ENT-BRIDGE` is carried
+  per-claim and is the binding conditionality of the whole module.
+- Drop the suffix to plain `gold-formal-core` when the companion note exists, and
+  replace the `Canonical paper` bullet with its path. Four places carry the status:
+  `coverage.json`, this module's `PaperMap.md` `## Status`, the root `README.md`
+  coverage table, and `claims_matrix.json` (derived — regenerate, never hand-edit).

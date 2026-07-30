@@ -17,6 +17,6 @@
     {"paper": "consciousness-nominalisation", "module": "ConsciousnessNominalisation", "status": "gold-formal-core"},
     {"paper": "monograph-qualia", "module": "MonographQualia", "status": "gold-formal-core"},
     {"paper": "rom-legitimacy-carve", "module": "RegimeTenure", "status": "gold-formal-core"},
-    {"paper": "agonism-endogenisation", "module": "AgonismEndogenisation", "status": "gold-formal-core"}
+    {"paper": "agonism-endogenisation", "module": "AgonismEndogenisation", "status": "gold-formal-core-prospective"}
   ]
 }

@@ -306,7 +306,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "paper_level",
@@ -345,7 +345,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "paper_level",
@@ -384,7 +384,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "paper_level",
@@ -423,7 +423,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "paper_level",
@@ -462,7 +462,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "paper_level",
@@ -501,7 +501,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "paper_level",
@@ -540,7 +540,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "paper_level",
@@ -579,7 +579,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -611,7 +611,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -643,7 +643,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -674,7 +674,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -708,7 +708,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -741,7 +741,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -774,7 +774,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -807,7 +807,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -837,7 +837,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -870,7 +870,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -903,7 +903,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -936,7 +936,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -967,7 +967,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1000,7 +1000,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1031,7 +1031,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1062,7 +1062,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1095,7 +1095,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1129,7 +1129,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1162,7 +1162,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1195,7 +1195,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1226,7 +1226,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1258,7 +1258,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1292,7 +1292,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -1325,7 +1325,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_scope": "claim_level",
@@ -5969,7 +5969,7 @@
       ],
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "gold-formal-core-prospective"
     },
     {
       "assumption_tags": [

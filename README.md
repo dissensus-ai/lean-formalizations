@@ -19,13 +19,18 @@ Machine-checked proofs in Lean 4 for results across canonical research papers by
 - Theorem naming convention is documented in `THEOREM_ID_CONVENTIONS.md`.
 - Each paper module includes `PaperMap.md` mapping manuscript theorem IDs to Lean declarations.
 - Assumption tags and validity domains are tracked in `ASSUMPTIONS_LEDGER.md`.
+- A `-prospective` suffix on a status means the formalization came *first*: the Lean
+  meets the tier's depth bar, but there is no manuscript yet for it to be at parity
+  *with*. The tier describes the proofs, not coverage of a paper. Such a module carries
+  the same gates as its unsuffixed tier — for gold, claim-level assumption tags on every
+  gold claim — and the suffix is dropped once the manuscript exists.
 
 | Module | Paper | Status | Theorems |
 |---|---|---|---:|
 | `AxiomOfConsent` | The Axiom of Consent ([arXiv:2601.06692](https://arxiv.org/abs/2601.06692)) | gold-formal-core | 28 |
 | `ROM` | The Replicator-Optimization Mechanism ([arXiv:2601.06363](https://arxiv.org/abs/2601.06363)) | gold-formal-core | 25 |
 | `RegimeTenure` | When Suppression Fails (ROM legitimacy carve) | gold-formal-core | 16 |
-| `AgonismEndogenisation` | Optimal friction dose (AoC × agonism control, note in preparation) | gold-formal-core | 23 |
+| `AgonismEndogenisation` | Optimal friction dose (AoC × agonism control, note in preparation) | gold-formal-core-prospective | 23 |
 | `ConsensualSovereignty` | Consensual Sovereignty | gold-formal-core | 19 |
 | `ROMEthics` | ROM ethics bridge (welfare/survival) | gold-formal-core | 11 |
 | `IdentityThesis` | Identity is Irreducibly Relational | gold-formal-core | 22 |
