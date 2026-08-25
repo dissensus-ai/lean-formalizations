@@ -8,15 +8,51 @@
     σ ≥ 0       total stake
     α ∈ (-1, 1]  aggregate alignment
     ε ∈ [0, 1]   information entropy
+
+  ════════════════════════════════════════════════════════════════════════════
+  RETRACTED — 30 July 2026. Read before using anything in this file.
+  ════════════════════════════════════════════════════════════════════════════
+
+  The closed form below is not the first-order expansion of expected delegation
+  regret about the origin under any data-generating process, and no affine
+  reparameterisation makes it one.
+
+    ε — no first-order term exists. The expansion has a Θ(√ε) cusp at 0⁺ with
+        infinite right-derivative, plus a discontinuity at exactly ε = 0. The
+        sign is belief-model-dependent. The ε-exponent flips sign with α, which
+        no product form admits.
+    α — not identified by the design. E[G](α) = E[G](−α) is an exact
+        distributional identity, so the alignment effect dies on identification,
+        not on sign.
+    σ — exact but empty. The delegated policy is provably w-free, so degree-1
+        homogeneity is a units identity, not a comparative static.
+
+  The rectified apparatus replaces this single functional with three typed
+  objects: the signed delegation gap G := W*(principal-executed) − W(realised),
+  friction F := max(G, 0), and delegation surplus B := max(−G, 0).
+
+  Every theorem below remains a VALID STATEMENT ABOUT THIS FORMULA. Lean did not
+  fail. What is withdrawn is the mapping from these theorems to claims about
+  coordination. Per-theorem dispositions are marked inline and tabulated in the
+  repository README and in this module's PaperMap.md.
 -/
 
 import Mathlib.Tactic
 
 namespace AxiomOfConsent
 
-/-! ## Core Definition -/
+/-! ## Core Definition
 
-/-- The friction function F(σ, α, ε) = σ · (1 + ε) / (1 + α) (Paper Def. 2.4). -/
+**RETRACTED (2026-07-30).** See the file header. The definition is kept so the
+existing theorems still elaborate and so the retraction has something to point
+at; it is not a current claim about coordination friction. -/
+
+/-- The friction function F(σ, α, ε) = σ · (1 + ε) / (1 + α) (Paper Def. 2.4).
+
+**RETRACTED 2026-07-30.** Not the first-order expansion of expected delegation
+regret under any DGP. See the file header for the per-argument findings and the
+replacement (G / F / B). Theorems about this definition remain valid as algebra;
+their mapping to coordination claims is withdrawn. -/
 noncomputable def friction (σ α ε : ℝ) : ℝ := σ * (1 + ε) / (1 + α)
 
 /-! ## Zero Friction Condition (Paper §2, Proposition)
@@ -61,12 +97,18 @@ theorem friction_pos {σ α ε : ℝ}
 /-! ## Irreducible Minimum (Paper §4, Corollary)
 F_min = σ/2 at perfect alignment (α = 1, ε = 0). -/
 
-/-- At perfect alignment and zero entropy, F = σ/2. -/
+/-- At perfect alignment and zero entropy, F = σ/2.
+
+**WITHDRAWN 2026-07-30 (σ/2 baseline).** The real floor is the quantization floor
+Var(μ)/2 + 1/48, which is alignment-dependent and exactly zero at ρ = −1/3. True
+of this formula; not a claim about coordination. -/
 theorem friction_at_perfect_alignment (σ : ℝ) :
     friction σ 1 0 = σ / 2 := by
   unfold friction; ring
 
-/-- Global lower bound: F ≥ σ/2 for all valid parameters. -/
+/-- Global lower bound: F ≥ σ/2 for all valid parameters.
+
+**WITHDRAWN 2026-07-30 (σ/2 baseline).** See `friction_at_perfect_alignment`. -/
 theorem friction_ge_half_stake {σ α ε : ℝ}
     (hσ : 0 ≤ σ) (hα : -1 < α) (hα' : α ≤ 1) (hε : 0 ≤ ε) :
     σ / 2 ≤ friction σ α ε := by
@@ -83,7 +125,12 @@ theorem friction_ge_half_stake {σ α ε : ℝ}
 Three results characterizing how F responds to each parameter. -/
 
 /-- Alignment Effect: F is strictly decreasing in α.
-∂F/∂α = -σ(1+ε)/(1+α)² < 0 -/
+∂F/∂α = -σ(1+ε)/(1+α)² < 0
+
+**WITHDRAWN 2026-07-30.** The Alignment Effect dies on identification, not on
+sign: E[G](α) = E[G](−α) is an exact distributional identity, so the design
+cannot identify a monotone α-effect at all. The inequality below is a true fact
+about the formula and is not evidence for the effect. -/
 theorem friction_strict_anti_alignment {σ α₁ α₂ ε : ℝ}
     (hσ : 0 < σ) (hε : 0 ≤ ε)
     (hα₁ : -1 < α₁) (h : α₁ < α₂) :
@@ -104,7 +151,12 @@ theorem friction_strict_mono_stake {σ₁ σ₂ α ε : ℝ}
   nlinarith
 
 /-- Entropy Effect: F is strictly increasing in ε.
-∂F/∂ε = σ/(1+α) > 0 -/
+∂F/∂ε = σ/(1+α) > 0
+
+**WITHDRAWN 2026-07-30.** Non-monotone under every belief model tested. No
+first-order term in ε exists — the expansion has a Θ(√ε) cusp at 0⁺ with
+infinite right-derivative, and the ε-exponent flips sign with α, which no
+product form admits. -/
 theorem friction_strict_mono_entropy {σ α ε₁ ε₂ : ℝ}
     (hσ : 0 < σ) (hα : -1 < α) (h : ε₁ < ε₂) :
     friction σ α ε₁ < friction σ α ε₂ := by
@@ -130,7 +182,11 @@ theorem friction_nonneg {σ α ε : ℝ}
   · linarith
 
 /-- Misalignment divergence: as α → -1⁺, friction grows without bound.
-For any bound B > 0, there exists valid α with F > B. -/
+For any bound B > 0, there exists valid α with F > B.
+
+**WITHDRAWN 2026-07-30.** Downstream of the retracted signed alignment
+denominator. The divergence is a property of the pole in `1/(1+α)`, and that
+denominator is not identified. -/
 theorem friction_unbounded {σ ε B : ℝ}
     (hσ : 0 < σ) (hε : 0 ≤ ε) (hB : 0 < B) :
     ∃ α : ℝ, -1 < α ∧ B < friction σ α ε := by

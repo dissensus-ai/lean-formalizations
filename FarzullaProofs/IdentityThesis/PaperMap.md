@@ -71,4 +71,4 @@
 - Encoding-divergence claims are representation-dependent and do not imply ontology-level disagreement without structural interpretation.
 
 ## Status
-- gold-formal-core
+- definitional-algebra

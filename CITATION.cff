@@ -1,13 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software, please cite it as below. Do not cite v2.0.0 — see the repository README."
 type: software
-title: "FarzullaProofs: Machine-Checked Proofs for Interdisciplinary Research"
-version: 2.0.0
-date-released: 2026-07-11
+title: "FarzullaProofs: Lean 4 Formalisations of Definitions and Elementary Algebra"
+version: 3.0.0
+date-released: 2026-08-25
 doi: 10.5281/zenodo.21315610
 license: CC-BY-4.0
-url: https://github.com/studiofarzulla/lean-formalizations
-repository-code: https://github.com/studiofarzulla/lean-formalizations
+url: https://github.com/dissensus-ai/lean-formalizations
+repository-code: https://github.com/dissensus-ai/lean-formalizations
+
+abstract: >-
+  Lean 4 formalisations of the definitions and elementary algebra of research papers by
+  Murad Farzulla, checked against Mathlib. Lean verifies that the proofs follow from the
+  stated definitions; it does not establish that the definitions faithfully render the
+  papers' constructs, and it is not evidence for the papers' substantive claims. Zero
+  `sorry` does not mean no unproven assumptions — several modules rest on modelling
+  assumptions tracked in ASSUMPTIONS_LEDGER.md. Version 3.0.0 supersedes 2.0.0, which
+  formalised a functional retracted on 30 July 2026 and carried self-assigned depth labels
+  withdrawn in the August 2026 audit. Nine modules were archived in that audit and are not
+  part of this release.
 
 authors:
   - family-names: Farzulla
@@ -17,24 +28,12 @@ authors:
 keywords:
   - lean4
   - mathlib
-  - formal verification
-  - theorem proving
-  - quantum mechanics
-  - game theory
-  - friction dynamics
-  - structural identity
+  - formalisation
 
 references:
   - type: article
-    title: "Quantum Statistics from Oscillatory Sampling"
-    authors:
-      - family-names: Farzulla
-        given-names: Murad
-    doi: 10.5281/zenodo.18091063
-    year: 2026
-
-  - type: article
     title: "The Axiom of Consent: Friction Dynamics in Multi-Agent Coordination"
+    notes: "The friction functional formalised in this library was retracted on 2026-07-30."
     authors:
       - family-names: Farzulla
         given-names: Murad

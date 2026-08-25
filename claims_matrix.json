@@ -1,274 +1,6 @@
 {
-  "claim_count": 257,
+  "claim_count": 162,
   "claims": [
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-LINEAR-UTILITY"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-bronze-1",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "amlUtility",
-      "manuscript_reference": "THM-AMLParadox-bronze-1",
-      "mapping_section": "Bronze mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-LINEAR-UTILITY",
-        "A-AML-NONNEG"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-bronze-3",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "amlUtility_anti_fp",
-      "manuscript_reference": "THM-AMLParadox-bronze-3",
-      "mapping_section": "Bronze mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-LINEAR-UTILITY"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-bronze-4",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "amlUtility_eq_tp_of_zero_penalty",
-      "manuscript_reference": "THM-AMLParadox-bronze-4",
-      "mapping_section": "Bronze mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-LINEAR-UTILITY"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-bronze-2",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "amlUtility_mono_tp",
-      "manuscript_reference": "THM-AMLParadox-bronze-2",
-      "mapping_section": "Bronze mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-LINEAR-UTILITY"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-gold-3",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "amlUtility_eq_add_scaled",
-      "manuscript_reference": "THM-AMLParadox-gold-3",
-      "mapping_section": "Gold mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-LINEAR-UTILITY"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-gold-4",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "amlUtility_eq_gap_of_unit_penalty",
-      "manuscript_reference": "THM-AMLParadox-gold-4",
-      "mapping_section": "Gold mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-TOTAL-POS"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-gold-1",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "netDetectionAdvantage_eq_zero_of_eq",
-      "manuscript_reference": "THM-AMLParadox-gold-1",
-      "mapping_section": "Gold mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-TOTAL-POS"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-gold-2",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "netDetectionAdvantage_nonneg_of_tp_ge_fp",
-      "manuscript_reference": "THM-AMLParadox-gold-2",
-      "mapping_section": "Gold mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-LINEAR-UTILITY",
-        "A-AML-NONNEG"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-silver-6",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "amlUtility_anti_penalty",
-      "manuscript_reference": "THM-AMLParadox-silver-6",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-TOTAL-POS"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-silver-1",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "falsePositiveRate",
-      "manuscript_reference": "THM-AMLParadox-silver-1",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-TOTAL-POS"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-silver-3",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "netDetectionAdvantage",
-      "manuscript_reference": "THM-AMLParadox-silver-3",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-TOTAL-POS"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-silver-4",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "netDetectionAdvantage_eq_scaled_gap",
-      "manuscript_reference": "THM-AMLParadox-silver-4",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-TOTAL-POS"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-silver-5",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "netDetectionAdvantage_pos_of_tp_gt_fp",
-      "manuscript_reference": "THM-AMLParadox-silver-5",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AML-TOTAL-POS"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_id": "THM-AMLParadox-silver-2",
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_declaration": "truePositiveRate",
-      "manuscript_reference": "THM-AMLParadox-silver-2",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
     {
       "assumption_scope": "paper_level",
       "assumption_tags": [
@@ -306,7 +38,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "paper_level",
@@ -345,7 +77,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "paper_level",
@@ -384,7 +116,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "paper_level",
@@ -423,7 +155,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "paper_level",
@@ -462,7 +194,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "paper_level",
@@ -501,7 +233,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "paper_level",
@@ -540,7 +272,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "paper_level",
@@ -579,7 +311,7 @@
       "mapping_section": "Core mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -611,7 +343,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -643,7 +375,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -674,7 +406,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -708,7 +440,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -741,7 +473,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -774,7 +506,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -807,7 +539,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -837,7 +569,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -870,7 +602,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -903,7 +635,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -936,7 +668,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -967,7 +699,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1000,7 +732,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1031,7 +763,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1062,7 +794,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1095,7 +827,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1129,7 +861,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1162,7 +894,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1195,7 +927,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1226,7 +958,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1258,7 +990,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1292,7 +1024,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "claim_level",
@@ -1325,509 +1057,7 @@
       "mapping_section": "Gold mapping",
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-DEN-POS"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-bronze-1",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "protectionLevel",
-      "manuscript_reference": "THM-AsymptoticProtection-bronze-1",
-      "mapping_section": "Bronze mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-NONNEG"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-bronze-3",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "protectionLevel_le_one",
-      "manuscript_reference": "THM-AsymptoticProtection-bronze-3",
-      "mapping_section": "Bronze mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-NONNEG"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-bronze-2",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "protectionLevel_nonneg",
-      "manuscript_reference": "THM-AsymptoticProtection-bronze-2",
-      "mapping_section": "Bronze mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-DEN-POS"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-bronze-4",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "protectionLevel_zero_effort",
-      "manuscript_reference": "THM-AsymptoticProtection-bronze-4",
-      "mapping_section": "Bronze mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-DEN-POS"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-gold-2",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "protectionLevel_add_saturationGap",
-      "manuscript_reference": "THM-AsymptoticProtection-gold-2",
-      "mapping_section": "Gold mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "NONE"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-gold-4",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "protectionLevel_eq_one_sub_saturationGap",
-      "manuscript_reference": "THM-AsymptoticProtection-gold-4",
-      "mapping_section": "Gold mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "NONE"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-gold-3",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "saturationGap_eq_one_sub_protectionLevel",
-      "manuscript_reference": "THM-AsymptoticProtection-gold-3",
-      "mapping_section": "Gold mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-NONNEG"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-gold-1",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "saturationGap_le_one",
-      "manuscript_reference": "THM-AsymptoticProtection-gold-1",
-      "mapping_section": "Gold mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-DEN-POS"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-silver-1",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "saturationGap",
-      "manuscript_reference": "THM-AsymptoticProtection-silver-1",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-DEN-POS",
-        "A-AP-EFFORT-MONO",
-        "A-AP-NONNEG"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-silver-4",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "saturationGap_anti_effort",
-      "manuscript_reference": "THM-AsymptoticProtection-silver-4",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-DEN-POS"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-silver-3",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "saturationGap_eq_inv",
-      "manuscript_reference": "THM-AsymptoticProtection-silver-3",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-NONNEG"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-silver-2",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "saturationGap_nonneg",
-      "manuscript_reference": "THM-AsymptoticProtection-silver-2",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AP-DEN-POS"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_id": "THM-AsymptoticProtection-silver-5",
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_declaration": "saturationGap_zero_effort",
-      "manuscript_reference": "THM-AsymptoticProtection-silver-5",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-bronze-1",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "residualIncidents",
-      "manuscript_reference": "THM-AutonomousRedteam-bronze-1",
-      "mapping_section": "Bronze mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-BOUNDS",
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-bronze-2",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "residualIncidents_anti_blocked",
-      "manuscript_reference": "THM-AutonomousRedteam-bronze-2",
-      "mapping_section": "Bronze mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-BOUNDS",
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-bronze-4",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "residualIncidents_nonneg",
-      "manuscript_reference": "THM-AutonomousRedteam-bronze-4",
-      "mapping_section": "Bronze mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-bronze-3",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "residualIncidents_zero_of_full_block",
-      "manuscript_reference": "THM-AutonomousRedteam-bronze-3",
-      "mapping_section": "Bronze mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-INC-POS",
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-gold-4",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "incidents_mul_one_sub_ratio_eq_residual",
-      "manuscript_reference": "THM-AutonomousRedteam-gold-4",
-      "mapping_section": "Gold mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "NONE"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-gold-3",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "reductionRatio_zero_blocked",
-      "manuscript_reference": "THM-AutonomousRedteam-gold-3",
-      "mapping_section": "Gold mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-gold-1",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "residualIncidents_add_blocked",
-      "manuscript_reference": "THM-AutonomousRedteam-gold-1",
-      "mapping_section": "Gold mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-BOUNDS",
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-gold-2",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "residualIncidents_le_incidents",
-      "manuscript_reference": "THM-AutonomousRedteam-gold-2",
-      "mapping_section": "Gold mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-INC-POS"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-silver-1",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "reductionRatio",
-      "manuscript_reference": "THM-AutonomousRedteam-silver-1",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-BOUNDS",
-        "A-AR-INC-POS"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-silver-2",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "reductionRatio_bounds",
-      "manuscript_reference": "THM-AutonomousRedteam-silver-2",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-BOUNDS"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-silver-4",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "residualIncidents_anti_ratio",
-      "manuscript_reference": "THM-AutonomousRedteam-silver-4",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-INC-POS",
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-silver-3",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "residualIncidents_eq_incidents_mul_one_sub_ratio",
-      "manuscript_reference": "THM-AutonomousRedteam-silver-3",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_id": "THM-AutonomousRedteam-silver-5",
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_declaration": "residualIncidents_zero_of_ratio_one",
-      "manuscript_reference": "THM-AutonomousRedteam-silver-5",
-      "mapping_section": "Silver bridge mapping",
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_scope": "paper_level",
@@ -1852,7 +1082,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "paper_level",
@@ -1877,7 +1107,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "paper_level",
@@ -1902,7 +1132,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "paper_level",
@@ -1927,7 +1157,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "paper_level",
@@ -1952,7 +1182,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "paper_level",
@@ -1977,7 +1207,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "paper_level",
@@ -2002,7 +1232,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2021,7 +1251,7 @@
       "mapping_section": "Gold extensions",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2040,7 +1270,7 @@
       "mapping_section": "Gold extensions",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2059,7 +1289,7 @@
       "mapping_section": "Gold extensions",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2080,7 +1310,7 @@
       "mapping_section": "Gold extensions",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2100,7 +1330,7 @@
       "mapping_section": "Gold extensions",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2120,7 +1350,7 @@
       "mapping_section": "Gold extensions",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2141,7 +1371,7 @@
       "mapping_section": "Transfer mapping",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2161,7 +1391,7 @@
       "mapping_section": "Transfer mapping",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2180,7 +1410,7 @@
       "mapping_section": "Transfer mapping",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2199,7 +1429,7 @@
       "mapping_section": "Transfer mapping",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "claim_level",
@@ -2219,518 +1449,7 @@
       "mapping_section": "Transfer mapping",
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-bronze-1",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "composedEpsilon",
-      "manuscript_reference": "THM-CBDCPrivacy-bronze-1",
-      "mapping_section": "Bronze mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-bronze-3",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "composedEpsilon_comm",
-      "manuscript_reference": "THM-CBDCPrivacy-bronze-3",
-      "mapping_section": "Bronze mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-bronze-4",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "composedEpsilon_mono_left",
-      "manuscript_reference": "THM-CBDCPrivacy-bronze-4",
-      "mapping_section": "Bronze mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP",
-        "A-CBDC-EPS-NN"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-bronze-2",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "composedEpsilon_nonneg",
-      "manuscript_reference": "THM-CBDCPrivacy-bronze-2",
-      "mapping_section": "Bronze mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP",
-        "A-CBDC-AVG-NORM"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-gold-4",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "composedEpsilon_eq_repeated_two",
-      "manuscript_reference": "THM-CBDCPrivacy-gold-4",
-      "mapping_section": "Gold mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-gold-2",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "repeatedEpsilon_add_eps",
-      "manuscript_reference": "THM-CBDCPrivacy-gold-2",
-      "mapping_section": "Gold mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP",
-        "A-CBDC-STEPS-MONO"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-gold-3",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "repeatedEpsilon_add_steps",
-      "manuscript_reference": "THM-CBDCPrivacy-gold-3",
-      "mapping_section": "Gold mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-gold-1",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "repeatedEpsilon_zero",
-      "manuscript_reference": "THM-CBDCPrivacy-gold-1",
-      "mapping_section": "Gold mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-silver-1",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "repeatedEpsilon",
-      "manuscript_reference": "THM-CBDCPrivacy-silver-1",
-      "mapping_section": "Silver bridge mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP",
-        "A-CBDC-EPS-NN",
-        "A-CBDC-STEPS-MONO"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-silver-4",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "repeatedEpsilon_mono_steps",
-      "manuscript_reference": "THM-CBDCPrivacy-silver-4",
-      "mapping_section": "Silver bridge mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP",
-        "A-CBDC-EPS-NN"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-silver-3",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "repeatedEpsilon_nonneg",
-      "manuscript_reference": "THM-CBDCPrivacy-silver-3",
-      "mapping_section": "Silver bridge mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-silver-2",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "repeatedEpsilon_succ",
-      "manuscript_reference": "THM-CBDCPrivacy-silver-2",
-      "mapping_section": "Silver bridge mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_id": "THM-CBDCPrivacy-silver-5",
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_declaration": "repeatedEpsilon_two_eq_composed",
-      "manuscript_reference": "THM-CBDCPrivacy-silver-5",
-      "mapping_section": "Silver bridge mapping",
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-bronze-1",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingGap",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-bronze-1",
-      "mapping_section": "Bronze mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-GROUNDED-MONO",
-        "A-CN-LINEAR-GAP"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-bronze-4",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingGap_anti_grounded",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-bronze-4",
-      "mapping_section": "Bronze mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-bronze-3",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingGap_pos",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-bronze-3",
-      "mapping_section": "Bronze mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-bronze-2",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingGap_self",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-bronze-2",
-      "mapping_section": "Bronze mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP",
-        "A-CN-NORM-DEN"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-gold-4",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingDeficit_eq_zero_of_eq",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-gold-4",
-      "mapping_section": "Gold mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP",
-        "A-CN-NORM-DEN"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-gold-3",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingDeficit_ge_neg_abs_gap",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-gold-3",
-      "mapping_section": "Gold mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP",
-        "A-CN-NORM-DEN"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-gold-2",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingDeficit_nonneg_of_gap_nonneg",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-gold-2",
-      "mapping_section": "Gold mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP",
-        "A-CN-ZERO-CHAR"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-gold-1",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingGap_eq_zero_iff",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-gold-1",
-      "mapping_section": "Gold mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP",
-        "A-CN-NORM-DEN"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-silver-1",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingDeficit",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-silver-1",
-      "mapping_section": "Silver bridge mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-GROUNDED-MONO",
-        "A-CN-LINEAR-GAP",
-        "A-CN-NORM-DEN"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-silver-4",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingDeficit_anti_grounded",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-silver-4",
-      "mapping_section": "Silver bridge mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP",
-        "A-CN-NORM-DEN"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-silver-5",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingDeficit_le_abs_gap",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-silver-5",
-      "mapping_section": "Silver bridge mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP",
-        "A-CN-NORM-DEN"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-silver-3",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingDeficit_pos",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-silver-3",
-      "mapping_section": "Silver bridge mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-CN-LINEAR-GAP",
-        "A-CN-NORM-DEN"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_id": "THM-ConsciousnessNominalisation-silver-2",
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_declaration": "groundingDeficit_self",
-      "manuscript_reference": "THM-ConsciousnessNominalisation-silver-2",
-      "mapping_section": "Silver bridge mapping",
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_scope": "paper_level",
@@ -2758,7 +1477,7 @@
       "mapping_section": "Core mapped claims",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -2786,7 +1505,7 @@
       "mapping_section": "Core mapped claims",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -2814,7 +1533,7 @@
       "mapping_section": "Core mapped claims",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -2842,7 +1561,7 @@
       "mapping_section": "Core mapped claims",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -2870,7 +1589,7 @@
       "mapping_section": "Core mapped claims",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -2898,7 +1617,7 @@
       "mapping_section": "Core mapped claims",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -2926,7 +1645,7 @@
       "mapping_section": "Core mapped claims",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -2946,7 +1665,7 @@
       "mapping_section": "Gold extensions",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -2968,7 +1687,7 @@
       "mapping_section": "Gold extensions",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -2987,7 +1706,7 @@
       "mapping_section": "Gold extensions",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3006,7 +1725,7 @@
       "mapping_section": "Gold extensions",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3025,7 +1744,7 @@
       "mapping_section": "Gold extensions",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3045,7 +1764,7 @@
       "mapping_section": "Gold extensions",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3066,7 +1785,7 @@
       "mapping_section": "Gold extensions",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3085,7 +1804,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3105,7 +1824,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3124,7 +1843,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3143,7 +1862,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3163,7 +1882,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3183,7 +1902,7 @@
       "mapping_section": "Bronze mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3204,7 +1923,7 @@
       "mapping_section": "Bronze mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3225,7 +1944,7 @@
       "mapping_section": "Bronze mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3246,7 +1965,7 @@
       "mapping_section": "Bronze mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3266,7 +1985,7 @@
       "mapping_section": "Gold mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3288,7 +2007,7 @@
       "mapping_section": "Gold mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3309,7 +2028,7 @@
       "mapping_section": "Gold mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3330,7 +2049,7 @@
       "mapping_section": "Gold mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3351,7 +2070,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3371,7 +2090,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3392,7 +2111,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3413,7 +2132,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3434,7 +2153,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3454,7 +2173,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3475,7 +2194,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3495,7 +2214,7 @@
       "mapping_section": "Bronze mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3515,7 +2234,7 @@
       "mapping_section": "Bronze mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3535,7 +2254,7 @@
       "mapping_section": "Bronze mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3555,7 +2274,7 @@
       "mapping_section": "Bronze mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3575,7 +2294,7 @@
       "mapping_section": "Gold mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3595,7 +2314,7 @@
       "mapping_section": "Gold mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3615,7 +2334,7 @@
       "mapping_section": "Gold mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3635,7 +2354,7 @@
       "mapping_section": "Gold mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3655,7 +2374,7 @@
       "mapping_section": "Gold mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3675,7 +2394,7 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3695,7 +2414,7 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3715,7 +2434,7 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3735,7 +2454,7 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3755,7 +2474,7 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3775,7 +2494,7 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3795,7 +2514,7 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3815,7 +2534,7 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3836,7 +2555,7 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -3856,590 +2575,33 @@
       "mapping_section": "Silver mapping",
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
-      "assumption_scope": "claim_level",
+      "assumption_scope": "paper_level",
       "assumption_tags": [
-        "A-MQ-ABS-METRIC"
+        "A-DISC-EQ0",
+        "A-DISC-POS",
+        "A-DYN-MOVEQ",
+        "A-DYN-VARPATH",
+        "A-ROM-F-NN",
+        "A-ROM-L-NN",
+        "A-ROM-ROWSTOCH",
+        "A-ROM-SIMPLEX"
       ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-bronze-1",
+      "canonical_paper": "papers-official/rom-ethics/main.tex",
+      "claim_id": "",
       "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
+        "If row-stochasticity fails, mass-preservation claims do not apply.",
+        "If friction can be below `-1`, survival denominator can fail and sign/bound claims break.",
+        "If path variation witness is absent, no-static transfer theorem is not triggered."
       ],
-      "lean_declaration": "qualiaDistance",
-      "manuscript_reference": "THM-MonographQualia-bronze-1",
-      "mapping_section": "Bronze mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-bronze-2",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaDistance_nonneg",
-      "manuscript_reference": "THM-MonographQualia-bronze-2",
-      "mapping_section": "Bronze mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-bronze-3",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaDistance_self",
-      "manuscript_reference": "THM-MonographQualia-bronze-3",
-      "mapping_section": "Bronze mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-bronze-4",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaDistance_symm",
-      "manuscript_reference": "THM-MonographQualia-bronze-4",
-      "mapping_section": "Bronze mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-ZERO-CHAR"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-gold-1",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaDistance_eq_zero_iff",
-      "manuscript_reference": "THM-MonographQualia-gold-1",
-      "mapping_section": "Gold mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-ENERGY-SQ"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-gold-4",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaDistance_le_energy_add_one",
-      "manuscript_reference": "THM-MonographQualia-gold-4",
-      "mapping_section": "Gold mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-ENERGY-SQ",
-        "A-MQ-ZERO-CHAR"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-gold-3",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaEnergy_eq_zero_iff",
-      "manuscript_reference": "THM-MonographQualia-gold-3",
-      "mapping_section": "Gold mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-ENERGY-SQ",
-        "A-MQ-ZERO-CHAR"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-gold-2",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaEnergy_eq_zero_iff_distance_eq_zero",
-      "manuscript_reference": "THM-MonographQualia-gold-2",
-      "mapping_section": "Gold mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-TRIANGLE"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-silver-5",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaDistance_triangle",
-      "manuscript_reference": "THM-MonographQualia-silver-5",
-      "mapping_section": "Silver bridge mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-ENERGY-SQ"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-silver-1",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaEnergy",
-      "manuscript_reference": "THM-MonographQualia-silver-1",
-      "mapping_section": "Silver bridge mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-ENERGY-SQ"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-silver-2",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaEnergy_nonneg",
-      "manuscript_reference": "THM-MonographQualia-silver-2",
-      "mapping_section": "Silver bridge mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-ENERGY-SQ"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-silver-3",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaEnergy_self",
-      "manuscript_reference": "THM-MonographQualia-silver-3",
-      "mapping_section": "Silver bridge mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-ENERGY-SQ"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_id": "THM-MonographQualia-silver-4",
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_declaration": "qualiaEnergy_symm",
-      "manuscript_reference": "THM-MonographQualia-silver-4",
-      "mapping_section": "Silver bridge mapping",
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-bronze-4",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "normSq_conj",
-      "manuscript_reference": "THM-quantum-bronze-4 (conjugation invariance)",
-      "mapping_section": "Bronze mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-bronze-2",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "normSq_mul'",
-      "manuscript_reference": "THM-quantum-bronze-2 (intensity multiplicativity)",
-      "mapping_section": "Bronze mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-bronze-1",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "normSq_nonneg'",
-      "manuscript_reference": "THM-quantum-bronze-1 (intensity non-negativity)",
-      "mapping_section": "Bronze mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-bronze-5",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "normSq_real_mul",
-      "manuscript_reference": "THM-quantum-bronze-5 (real-scaling quadratic law)",
-      "mapping_section": "Bronze mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-bronze-3",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "normSq_zero'",
-      "manuscript_reference": "THM-quantum-bronze-3 (zero field intensity)",
-      "mapping_section": "Bronze mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-TRIG"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-gold-5",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "constructive_interference",
-      "manuscript_reference": "THM-quantum-gold-5 (fringe-extrema duality at canonical phases)",
-      "mapping_section": "Gold mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-gold-2",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "cross_term_eq_re_conj_mul",
-      "manuscript_reference": "THM-quantum-gold-2 (cross-term algebraic witness)",
-      "mapping_section": "Gold mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-TRIG"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-gold-6",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "destructive_interference",
-      "manuscript_reference": "THM-quantum-gold-6 (fringe-extrema null at odd phase)",
-      "mapping_section": "Gold mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-TRIG"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-gold-4",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "double_slit_trig",
-      "manuscript_reference": "THM-quantum-gold-4 (double-slit envelope identity)",
-      "mapping_section": "Gold mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-gold-1",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "interference_two_path",
-      "manuscript_reference": "THM-quantum-gold-1 (generalized interference decomposition pipeline)",
-      "mapping_section": "Gold mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX",
-        "A-QO-ORTHO"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-gold-3",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "no_interference_when_orthogonal",
-      "manuscript_reference": "THM-quantum-gold-3 (orthogonality-to-classical-addition bridge)",
-      "mapping_section": "Gold mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-TRIG"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-silver-5",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "constructive_interference",
-      "manuscript_reference": "THM-quantum-silver-5 (constructive interference case)",
-      "mapping_section": "Silver mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-silver-2",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "cross_term_eq_re_conj_mul",
-      "manuscript_reference": "THM-quantum-silver-2 (cross-term equals real-conjugate product)",
-      "mapping_section": "Silver mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-TRIG"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-silver-6",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "destructive_interference",
-      "manuscript_reference": "THM-quantum-silver-6 (destructive interference case)",
-      "mapping_section": "Silver mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-TRIG"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-silver-4",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "double_slit_trig",
-      "manuscript_reference": "THM-quantum-silver-4 (Eq. 22 half-angle identity)",
-      "mapping_section": "Silver mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-silver-1",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "interference_two_path",
-      "manuscript_reference": "THM-quantum-silver-1 (Eq. 19 two-path interference decomposition)",
-      "mapping_section": "Silver mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_scope": "claim_level",
-      "assumption_tags": [
-        "A-QO-CPLX",
-        "A-QO-ORTHO"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_id": "THM-quantum-silver-3",
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_declaration": "no_interference_when_orthogonal",
-      "manuscript_reference": "THM-quantum-silver-3 (Eq. 24 orthogonal no-interference limit)",
-      "mapping_section": "Silver mapping",
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
+      "lean_declaration": "detailed_balance_zero_flow",
+      "manuscript_reference": "Appendix D detailed balance",
+      "mapping_section": "Core mapping (selected)",
+      "module": "ROM",
+      "paper_map": "FarzullaProofs/ROM/PaperMap.md",
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -4465,7 +2627,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -4491,7 +2653,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -4517,7 +2679,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -4543,7 +2705,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -4569,7 +2731,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "paper_level",
@@ -4595,7 +2757,7 @@
       "mapping_section": "Core mapping (selected)",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4615,7 +2777,7 @@
       "mapping_section": "Gold extensions",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4635,7 +2797,7 @@
       "mapping_section": "Gold extensions",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4654,7 +2816,7 @@
       "mapping_section": "Gold extensions",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4673,7 +2835,7 @@
       "mapping_section": "Gold extensions",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4692,7 +2854,7 @@
       "mapping_section": "Gold extensions",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4711,7 +2873,7 @@
       "mapping_section": "Gold extensions",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4731,7 +2893,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4751,7 +2913,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4770,7 +2932,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4789,7 +2951,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4809,7 +2971,7 @@
       "mapping_section": "Transfer mapping",
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4828,7 +2990,7 @@
       "mapping_section": "Bronze mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4848,7 +3010,7 @@
       "mapping_section": "Bronze mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4867,7 +3029,7 @@
       "mapping_section": "Bronze mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4886,7 +3048,7 @@
       "mapping_section": "Bronze mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4906,7 +3068,7 @@
       "mapping_section": "Gold mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4927,7 +3089,7 @@
       "mapping_section": "Gold mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4946,7 +3108,7 @@
       "mapping_section": "Gold mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4967,7 +3129,7 @@
       "mapping_section": "Gold mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -4987,7 +3149,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5008,7 +3170,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5028,7 +3190,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5049,7 +3211,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5069,7 +3231,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5092,7 +3254,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5115,7 +3277,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5136,7 +3298,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5158,7 +3320,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5178,7 +3340,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5200,7 +3362,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5220,7 +3382,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5243,7 +3405,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5267,7 +3429,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5292,7 +3454,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5316,7 +3478,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5341,7 +3503,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5364,7 +3526,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5388,7 +3550,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5410,7 +3572,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5432,7 +3594,7 @@
       "mapping_section": "Gold mapping",
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5452,7 +3614,7 @@
       "mapping_section": "Bronze mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5471,7 +3633,7 @@
       "mapping_section": "Bronze mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5491,7 +3653,7 @@
       "mapping_section": "Bronze mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5511,7 +3673,7 @@
       "mapping_section": "Gold mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5532,7 +3694,7 @@
       "mapping_section": "Gold mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5552,7 +3714,7 @@
       "mapping_section": "Gold mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5573,7 +3735,7 @@
       "mapping_section": "Gold mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5592,7 +3754,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5611,7 +3773,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5631,7 +3793,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5651,7 +3813,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5670,7 +3832,7 @@
       "mapping_section": "Silver bridge mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_scope": "claim_level",
@@ -5689,78 +3851,11 @@
       "mapping_section": "Silver bridge mapping",
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     }
   ],
-  "paper_count": 16,
+  "paper_count": 9,
   "papers": [
-    {
-      "assumption_tags": [
-        "A-AML-LINEAR-UTILITY",
-        "A-AML-NONNEG",
-        "A-AML-TOTAL-POS"
-      ],
-      "canonical_paper": "papers-official/aml-paradox/main-arxiv.tex",
-      "claim_level_assumptions": {
-        "THM-AMLParadox-bronze-1": [
-          "A-AML-LINEAR-UTILITY"
-        ],
-        "THM-AMLParadox-bronze-2": [
-          "A-AML-LINEAR-UTILITY"
-        ],
-        "THM-AMLParadox-bronze-3": [
-          "A-AML-LINEAR-UTILITY",
-          "A-AML-NONNEG"
-        ],
-        "THM-AMLParadox-bronze-4": [
-          "A-AML-LINEAR-UTILITY"
-        ],
-        "THM-AMLParadox-gold-1": [
-          "A-AML-TOTAL-POS"
-        ],
-        "THM-AMLParadox-gold-2": [
-          "A-AML-TOTAL-POS"
-        ],
-        "THM-AMLParadox-gold-3": [
-          "A-AML-LINEAR-UTILITY"
-        ],
-        "THM-AMLParadox-gold-4": [
-          "A-AML-LINEAR-UTILITY"
-        ],
-        "THM-AMLParadox-silver-1": [
-          "A-AML-TOTAL-POS"
-        ],
-        "THM-AMLParadox-silver-2": [
-          "A-AML-TOTAL-POS"
-        ],
-        "THM-AMLParadox-silver-3": [
-          "A-AML-TOTAL-POS"
-        ],
-        "THM-AMLParadox-silver-4": [
-          "A-AML-TOTAL-POS"
-        ],
-        "THM-AMLParadox-silver-5": [
-          "A-AML-TOTAL-POS"
-        ],
-        "THM-AMLParadox-silver-6": [
-          "A-AML-LINEAR-UTILITY",
-          "A-AML-NONNEG"
-        ]
-      },
-      "falsification_boundaries": [
-        "If total alert volume is non-positive, normalized rate/advantage claims are not valid.",
-        "Utility monotonicity claims rely on linear TP/FP penalty form and do not cover nonlinear compliance objectives.",
-        "Positivity claims for net advantage require explicit TP > FP ordering in the mapped domain."
-      ],
-      "lean_entrypoints": [
-        "FarzullaProofs/AMLParadox/Basic.lean",
-        "FarzullaProofs/AMLParadox/Bridge.lean",
-        "FarzullaProofs/AMLParadox/Advanced.lean"
-      ],
-      "module": "AMLParadox",
-      "paper_map": "FarzullaProofs/AMLParadox/PaperMap.md",
-      "status": "gold-formal-core"
-    },
     {
       "assumption_tags": [
         "A-AE-DOSE-A-POS",
@@ -5969,139 +4064,7 @@
       ],
       "module": "AgonismEndogenisation",
       "paper_map": "FarzullaProofs/AgonismEndogenisation/PaperMap.md",
-      "status": "gold-formal-core-prospective"
-    },
-    {
-      "assumption_tags": [
-        "A-AP-DEN-POS",
-        "A-AP-EFFORT-MONO",
-        "A-AP-NONNEG"
-      ],
-      "canonical_paper": "papers-official/asymptotic/asymptotic-protection-sublimated.tex",
-      "claim_level_assumptions": {
-        "THM-AsymptoticProtection-bronze-1": [
-          "A-AP-DEN-POS"
-        ],
-        "THM-AsymptoticProtection-bronze-2": [
-          "A-AP-NONNEG"
-        ],
-        "THM-AsymptoticProtection-bronze-3": [
-          "A-AP-NONNEG"
-        ],
-        "THM-AsymptoticProtection-bronze-4": [
-          "A-AP-DEN-POS"
-        ],
-        "THM-AsymptoticProtection-gold-1": [
-          "A-AP-NONNEG"
-        ],
-        "THM-AsymptoticProtection-gold-2": [
-          "A-AP-DEN-POS"
-        ],
-        "THM-AsymptoticProtection-gold-3": [
-          "NONE"
-        ],
-        "THM-AsymptoticProtection-gold-4": [
-          "NONE"
-        ],
-        "THM-AsymptoticProtection-silver-1": [
-          "A-AP-DEN-POS"
-        ],
-        "THM-AsymptoticProtection-silver-2": [
-          "A-AP-NONNEG"
-        ],
-        "THM-AsymptoticProtection-silver-3": [
-          "A-AP-DEN-POS"
-        ],
-        "THM-AsymptoticProtection-silver-4": [
-          "A-AP-DEN-POS",
-          "A-AP-EFFORT-MONO",
-          "A-AP-NONNEG"
-        ],
-        "THM-AsymptoticProtection-silver-5": [
-          "A-AP-DEN-POS"
-        ]
-      },
-      "falsification_boundaries": [
-        "If denominator positivity (`1 + k*n > 0`) is not satisfied, rational closed-form and bounds claims can fail.",
-        "Anti-effort monotonicity claims apply only under nonnegative `k` and ordered effort comparisons.",
-        "These theorems formalize the deterministic algebraic scaffold; stochastic or adversarial perturbation models require additional assumptions."
-      ],
-      "lean_entrypoints": [
-        "FarzullaProofs/AsymptoticProtection/Basic.lean",
-        "FarzullaProofs/AsymptoticProtection/Bridge.lean",
-        "FarzullaProofs/AsymptoticProtection/Advanced.lean"
-      ],
-      "module": "AsymptoticProtection",
-      "paper_map": "FarzullaProofs/AsymptoticProtection/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_tags": [
-        "A-AR-BOUNDS",
-        "A-AR-INC-POS",
-        "A-AR-LINEAR-RESIDUAL"
-      ],
-      "canonical_paper": "papers-official/autonomous/autonomous-redteam.tex",
-      "claim_level_assumptions": {
-        "THM-AutonomousRedteam-bronze-1": [
-          "A-AR-LINEAR-RESIDUAL"
-        ],
-        "THM-AutonomousRedteam-bronze-2": [
-          "A-AR-BOUNDS",
-          "A-AR-LINEAR-RESIDUAL"
-        ],
-        "THM-AutonomousRedteam-bronze-3": [
-          "A-AR-LINEAR-RESIDUAL"
-        ],
-        "THM-AutonomousRedteam-bronze-4": [
-          "A-AR-BOUNDS",
-          "A-AR-LINEAR-RESIDUAL"
-        ],
-        "THM-AutonomousRedteam-gold-1": [
-          "A-AR-LINEAR-RESIDUAL"
-        ],
-        "THM-AutonomousRedteam-gold-2": [
-          "A-AR-BOUNDS",
-          "A-AR-LINEAR-RESIDUAL"
-        ],
-        "THM-AutonomousRedteam-gold-3": [
-          "NONE"
-        ],
-        "THM-AutonomousRedteam-gold-4": [
-          "A-AR-INC-POS",
-          "A-AR-LINEAR-RESIDUAL"
-        ],
-        "THM-AutonomousRedteam-silver-1": [
-          "A-AR-INC-POS"
-        ],
-        "THM-AutonomousRedteam-silver-2": [
-          "A-AR-BOUNDS",
-          "A-AR-INC-POS"
-        ],
-        "THM-AutonomousRedteam-silver-3": [
-          "A-AR-INC-POS",
-          "A-AR-LINEAR-RESIDUAL"
-        ],
-        "THM-AutonomousRedteam-silver-4": [
-          "A-AR-BOUNDS"
-        ],
-        "THM-AutonomousRedteam-silver-5": [
-          "A-AR-LINEAR-RESIDUAL"
-        ]
-      },
-      "falsification_boundaries": [
-        "Ratio-based statements require strictly positive incident baseline and fail at zero-denominator edge cases.",
-        "Residual monotonicity/anti-ratio claims assume linear residual accounting; nonlinear mitigation-response models are out of scope.",
-        "Bounds claims rely on explicit nonnegativity/order witnesses for blocked incidents and ratios."
-      ],
-      "lean_entrypoints": [
-        "FarzullaProofs/AutonomousRedteam/Basic.lean",
-        "FarzullaProofs/AutonomousRedteam/Bridge.lean",
-        "FarzullaProofs/AutonomousRedteam/Advanced.lean"
-      ],
-      "module": "AutonomousRedteam",
-      "paper_map": "FarzullaProofs/AutonomousRedteam/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra-assumption-carried"
     },
     {
       "assumption_tags": [
@@ -6169,150 +4132,7 @@
       ],
       "module": "AxiomOfConsent",
       "paper_map": "FarzullaProofs/AxiomOfConsent/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_tags": [
-        "A-CBDC-ADD-COMP",
-        "A-CBDC-AVG-NORM",
-        "A-CBDC-EPS-NN",
-        "A-CBDC-STEPS-MONO"
-      ],
-      "canonical_paper": "papers-official/cbdc-privacy/main.tex",
-      "claim_level_assumptions": {
-        "THM-CBDCPrivacy-bronze-1": [
-          "A-CBDC-ADD-COMP"
-        ],
-        "THM-CBDCPrivacy-bronze-2": [
-          "A-CBDC-ADD-COMP",
-          "A-CBDC-EPS-NN"
-        ],
-        "THM-CBDCPrivacy-bronze-3": [
-          "A-CBDC-ADD-COMP"
-        ],
-        "THM-CBDCPrivacy-bronze-4": [
-          "A-CBDC-ADD-COMP"
-        ],
-        "THM-CBDCPrivacy-gold-1": [
-          "A-CBDC-ADD-COMP"
-        ],
-        "THM-CBDCPrivacy-gold-2": [
-          "A-CBDC-ADD-COMP"
-        ],
-        "THM-CBDCPrivacy-gold-3": [
-          "A-CBDC-ADD-COMP",
-          "A-CBDC-STEPS-MONO"
-        ],
-        "THM-CBDCPrivacy-gold-4": [
-          "A-CBDC-ADD-COMP",
-          "A-CBDC-AVG-NORM"
-        ],
-        "THM-CBDCPrivacy-silver-1": [
-          "A-CBDC-ADD-COMP"
-        ],
-        "THM-CBDCPrivacy-silver-2": [
-          "A-CBDC-ADD-COMP"
-        ],
-        "THM-CBDCPrivacy-silver-3": [
-          "A-CBDC-ADD-COMP",
-          "A-CBDC-EPS-NN"
-        ],
-        "THM-CBDCPrivacy-silver-4": [
-          "A-CBDC-ADD-COMP",
-          "A-CBDC-EPS-NN",
-          "A-CBDC-STEPS-MONO"
-        ],
-        "THM-CBDCPrivacy-silver-5": [
-          "A-CBDC-ADD-COMP"
-        ]
-      },
-      "falsification_boundaries": [
-        "Results here assume linear/additive composition; advanced composition or concentrated DP variants are out of scope.",
-        "Nonnegativity and monotonicity claims rely on nonnegative epsilon budgets.",
-        "Step-growth comparisons require explicit ordering of release counts (`n <= m`)."
-      ],
-      "lean_entrypoints": [
-        "FarzullaProofs/CBDCPrivacy/Basic.lean",
-        "FarzullaProofs/CBDCPrivacy/Bridge.lean",
-        "FarzullaProofs/CBDCPrivacy/Advanced.lean"
-      ],
-      "module": "CBDCPrivacy",
-      "paper_map": "FarzullaProofs/CBDCPrivacy/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_tags": [
-        "A-CN-GROUNDED-MONO",
-        "A-CN-LINEAR-GAP",
-        "A-CN-NORM-DEN",
-        "A-CN-ZERO-CHAR"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-nominalisation/main.tex",
-      "claim_level_assumptions": {
-        "THM-ConsciousnessNominalisation-bronze-1": [
-          "A-CN-LINEAR-GAP"
-        ],
-        "THM-ConsciousnessNominalisation-bronze-2": [
-          "A-CN-LINEAR-GAP"
-        ],
-        "THM-ConsciousnessNominalisation-bronze-3": [
-          "A-CN-LINEAR-GAP"
-        ],
-        "THM-ConsciousnessNominalisation-bronze-4": [
-          "A-CN-GROUNDED-MONO",
-          "A-CN-LINEAR-GAP"
-        ],
-        "THM-ConsciousnessNominalisation-gold-1": [
-          "A-CN-LINEAR-GAP",
-          "A-CN-ZERO-CHAR"
-        ],
-        "THM-ConsciousnessNominalisation-gold-2": [
-          "A-CN-LINEAR-GAP",
-          "A-CN-NORM-DEN"
-        ],
-        "THM-ConsciousnessNominalisation-gold-3": [
-          "A-CN-LINEAR-GAP",
-          "A-CN-NORM-DEN"
-        ],
-        "THM-ConsciousnessNominalisation-gold-4": [
-          "A-CN-LINEAR-GAP",
-          "A-CN-NORM-DEN"
-        ],
-        "THM-ConsciousnessNominalisation-silver-1": [
-          "A-CN-LINEAR-GAP",
-          "A-CN-NORM-DEN"
-        ],
-        "THM-ConsciousnessNominalisation-silver-2": [
-          "A-CN-LINEAR-GAP",
-          "A-CN-NORM-DEN"
-        ],
-        "THM-ConsciousnessNominalisation-silver-3": [
-          "A-CN-LINEAR-GAP",
-          "A-CN-NORM-DEN"
-        ],
-        "THM-ConsciousnessNominalisation-silver-4": [
-          "A-CN-GROUNDED-MONO",
-          "A-CN-LINEAR-GAP",
-          "A-CN-NORM-DEN"
-        ],
-        "THM-ConsciousnessNominalisation-silver-5": [
-          "A-CN-LINEAR-GAP",
-          "A-CN-NORM-DEN"
-        ]
-      },
-      "falsification_boundaries": [
-        "Claims depend on linear gap semantics and do not directly transfer to nonlinear grounding functions.",
-        "Deficit normalization assumes denominator positivity via `|nominal| + 1`; alternative normalizations require remapping.",
-        "Anti-grounding monotonicity claims require explicit ordered grounding witnesses."
-      ],
-      "lean_entrypoints": [
-        "FarzullaProofs/ConsciousnessNominalisation/Basic.lean",
-        "FarzullaProofs/ConsciousnessNominalisation/Bridge.lean",
-        "FarzullaProofs/ConsciousnessNominalisation/Advanced.lean"
-      ],
-      "module": "ConsciousnessNominalisation",
-      "paper_map": "FarzullaProofs/ConsciousnessNominalisation/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "retracted-functional"
     },
     {
       "assumption_tags": [
@@ -6389,7 +4209,7 @@
       ],
       "module": "ConsensualSovereignty",
       "paper_map": "FarzullaProofs/ConsensualSovereignty/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_tags": [
@@ -6470,7 +4290,7 @@
       ],
       "module": "GenreMimicry",
       "paper_map": "FarzullaProofs/GenreMimicry/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_tags": [
@@ -6553,155 +4373,7 @@
       ],
       "module": "IdentityThesis",
       "paper_map": "FarzullaProofs/IdentityThesis/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_tags": [
-        "A-MQ-ABS-METRIC",
-        "A-MQ-ENERGY-SQ",
-        "A-MQ-TRIANGLE",
-        "A-MQ-ZERO-CHAR"
-      ],
-      "canonical_paper": "papers-official/monograph-qualia/consciousness-narrative-paper.tex",
-      "claim_level_assumptions": {
-        "THM-MonographQualia-bronze-1": [
-          "A-MQ-ABS-METRIC"
-        ],
-        "THM-MonographQualia-bronze-2": [
-          "A-MQ-ABS-METRIC"
-        ],
-        "THM-MonographQualia-bronze-3": [
-          "A-MQ-ABS-METRIC"
-        ],
-        "THM-MonographQualia-bronze-4": [
-          "A-MQ-ABS-METRIC"
-        ],
-        "THM-MonographQualia-gold-1": [
-          "A-MQ-ABS-METRIC",
-          "A-MQ-ZERO-CHAR"
-        ],
-        "THM-MonographQualia-gold-2": [
-          "A-MQ-ABS-METRIC",
-          "A-MQ-ENERGY-SQ",
-          "A-MQ-ZERO-CHAR"
-        ],
-        "THM-MonographQualia-gold-3": [
-          "A-MQ-ABS-METRIC",
-          "A-MQ-ENERGY-SQ",
-          "A-MQ-ZERO-CHAR"
-        ],
-        "THM-MonographQualia-gold-4": [
-          "A-MQ-ABS-METRIC",
-          "A-MQ-ENERGY-SQ"
-        ],
-        "THM-MonographQualia-silver-1": [
-          "A-MQ-ABS-METRIC",
-          "A-MQ-ENERGY-SQ"
-        ],
-        "THM-MonographQualia-silver-2": [
-          "A-MQ-ABS-METRIC",
-          "A-MQ-ENERGY-SQ"
-        ],
-        "THM-MonographQualia-silver-3": [
-          "A-MQ-ABS-METRIC",
-          "A-MQ-ENERGY-SQ"
-        ],
-        "THM-MonographQualia-silver-4": [
-          "A-MQ-ABS-METRIC",
-          "A-MQ-ENERGY-SQ"
-        ],
-        "THM-MonographQualia-silver-5": [
-          "A-MQ-ABS-METRIC",
-          "A-MQ-TRIANGLE"
-        ]
-      },
-      "falsification_boundaries": [
-        "Current mapping models qualia geometry in one-dimensional real terms; higher-dimensional or manifold models are out of scope.",
-        "Energy claims depend on squared-distance transform and do not imply physical-energy semantics without extra assumptions.",
-        "Triangle results cover metric consistency only, not perceptual calibration or psychometric identifiability."
-      ],
-      "lean_entrypoints": [
-        "FarzullaProofs/MonographQualia/Basic.lean",
-        "FarzullaProofs/MonographQualia/Bridge.lean",
-        "FarzullaProofs/MonographQualia/Advanced.lean"
-      ],
-      "module": "MonographQualia",
-      "paper_map": "FarzullaProofs/MonographQualia/PaperMap.md",
-      "status": "gold-formal-core"
-    },
-    {
-      "assumption_tags": [
-        "A-QO-CPLX",
-        "A-QO-ORTHO",
-        "A-QO-TRIG"
-      ],
-      "canonical_paper": "papers-official/quantum-oscillation/quantum-oscillatory-sampling.tex",
-      "claim_level_assumptions": {
-        "THM-quantum-bronze-1": [
-          "A-QO-CPLX"
-        ],
-        "THM-quantum-bronze-2": [
-          "A-QO-CPLX"
-        ],
-        "THM-quantum-bronze-3": [
-          "A-QO-CPLX"
-        ],
-        "THM-quantum-bronze-4": [
-          "A-QO-CPLX"
-        ],
-        "THM-quantum-bronze-5": [
-          "A-QO-CPLX"
-        ],
-        "THM-quantum-gold-1": [
-          "A-QO-CPLX"
-        ],
-        "THM-quantum-gold-2": [
-          "A-QO-CPLX"
-        ],
-        "THM-quantum-gold-3": [
-          "A-QO-CPLX",
-          "A-QO-ORTHO"
-        ],
-        "THM-quantum-gold-4": [
-          "A-QO-TRIG"
-        ],
-        "THM-quantum-gold-5": [
-          "A-QO-TRIG"
-        ],
-        "THM-quantum-gold-6": [
-          "A-QO-TRIG"
-        ],
-        "THM-quantum-silver-1": [
-          "A-QO-CPLX"
-        ],
-        "THM-quantum-silver-2": [
-          "A-QO-CPLX"
-        ],
-        "THM-quantum-silver-3": [
-          "A-QO-CPLX",
-          "A-QO-ORTHO"
-        ],
-        "THM-quantum-silver-4": [
-          "A-QO-TRIG"
-        ],
-        "THM-quantum-silver-5": [
-          "A-QO-TRIG"
-        ],
-        "THM-quantum-silver-6": [
-          "A-QO-TRIG"
-        ]
-      },
-      "falsification_boundaries": [
-        "If amplitudes are not modeled in standard complex arithmetic, interference decomposition formulas may not transfer.",
-        "The no-interference reduction requires an explicit orthogonality-style zero cross-term witness.",
-        "Double-slit identities here are phase-model specific; empirical fringe claims need additional physical parameter assumptions beyond the current algebraic layer."
-      ],
-      "lean_entrypoints": [
-        "FarzullaProofs/QuantumOscillatory/Interference.lean"
-      ],
-      "module": "QuantumOscillatory",
-      "paper_map": "FarzullaProofs/QuantumOscillatory/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_tags": [
@@ -6767,7 +4439,7 @@
       ],
       "module": "ROM",
       "paper_map": "FarzullaProofs/ROM/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_tags": [
@@ -6844,7 +4516,7 @@
       ],
       "module": "ROMEthics",
       "paper_map": "FarzullaProofs/ROMEthics/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_tags": [
@@ -6961,7 +4633,7 @@
       ],
       "module": "RegimeTenure",
       "paper_map": "FarzullaProofs/RegimeTenure/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     },
     {
       "assumption_tags": [
@@ -7033,7 +4705,7 @@
       ],
       "module": "SemanticVision",
       "paper_map": "FarzullaProofs/SemanticVision/PaperMap.md",
-      "status": "gold-formal-core"
+      "status": "definitional-algebra"
     }
   ],
   "source": "PaperMap.md",

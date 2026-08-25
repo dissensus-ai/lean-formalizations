@@ -1,349 +1,172 @@
 # FarzullaProofs
 
 [![Lean 4](https://img.shields.io/badge/Lean-v4.27.0-blue)](https://lean-lang.org/)
-[![Mathlib](https://img.shields.io/badge/Mathlib-v4.27.0-blue)](https://leanprover-community.github.io/mathlib4_docs/)
-[![CI](https://github.com/studiofarzulla/lean-formalizations/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/studiofarzulla/lean-formalizations/actions)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Machine-checked proofs in Lean 4 for results across canonical research papers by [Murad Farzulla](https://orcid.org/0009-0002-7164-8704), plus shared formal scaffolding for empirical-heavy papers. Formalization depth is tiered (Bronze/Silver/Gold) and tracked per paper.
-
-**Current scope:** 16 paper modules and shared `Common/` infrastructure — **269 machine-checked theorems**, ~3,000 lines of Lean, **zero `sorry`, zero custom axioms** (Lean 4 v4.27.0, Mathlib v4.27.0).
+Lean 4 formalisations accompanying research papers by
+[Murad Farzulla](https://orcid.org/0009-0002-7164-8704).
 
 ---
 
-## Papers and Theorems
+## Read this first
 
-### Program scope and coverage
+This repository was audited in August 2026. Two defects were found, and both are corrected
+here. Anyone who encountered an earlier version of this repository, the Zenodo deposit
+`10.5281/zenodo.21315611` (v2.0.0, 11 July 2026), or the release `v4.27.0` should read this
+section, because those copies state things this one withdraws.
 
-- Canonical paper coverage is tracked in `coverage.json`.
-- Theorem naming convention is documented in `THEOREM_ID_CONVENTIONS.md`.
-- Each paper module includes `PaperMap.md` mapping manuscript theorem IDs to Lean declarations.
-- Assumption tags and validity domains are tracked in `ASSUMPTIONS_LEDGER.md`.
-- A `-prospective` suffix on a status means the formalization came *first*: the Lean
-  meets the tier's depth bar, but there is no manuscript yet for it to be at parity
-  *with*. The tier describes the proofs, not coverage of a paper. Such a module carries
-  the same gates as its unsuffixed tier — for gold, claim-level assumption tags on every
-  gold claim — and the suffix is dropped once the manuscript exists.
+**1. The `AxiomOfConsent` module formalises a functional that has since been retracted.**
 
-| Module | Paper | Status | Theorems |
-|---|---|---|---:|
-| `AxiomOfConsent` | The Axiom of Consent ([arXiv:2601.06692](https://arxiv.org/abs/2601.06692)) | gold-formal-core | 28 |
-| `ROM` | The Replicator-Optimization Mechanism ([arXiv:2601.06363](https://arxiv.org/abs/2601.06363)) | gold-formal-core | 25 |
-| `RegimeTenure` | When Suppression Fails (ROM legitimacy carve) | gold-formal-core | 16 |
-| `AgonismEndogenisation` | Optimal friction dose (AoC × agonism control, note in preparation) | gold-formal-core-prospective | 23 |
-| `ConsensualSovereignty` | Consensual Sovereignty | gold-formal-core | 19 |
-| `ROMEthics` | ROM ethics bridge (welfare/survival) | gold-formal-core | 11 |
-| `IdentityThesis` | Identity is Irreducibly Relational | gold-formal-core | 22 |
-| `QuantumOscillatory` | Quantum Statistics from Oscillatory Sampling | gold-formal-core | 11 |
-| `SemanticVision` | Semantic Vision | gold-formal-core | 12 |
-| `GenreMimicry` | Genre Mimicry | gold-formal-core | 14 |
-| `AMLParadox` | Legitimate Extraction (AML paradox) | gold-formal-core | 10 |
-| `AsymptoticProtection` | Asymptotic Protection | gold-formal-core | 11 |
-| `AutonomousRedteam` | Autonomous Red Team | gold-formal-core | 11 |
-| `CBDCPrivacy` | CBDC Privacy Architecture | gold-formal-core | 11 |
-| `ConsciousnessNominalisation` | Consciousness as Nominalisation Error | gold-formal-core | 11 |
-| `MonographQualia` | Consciousness Monograph (qualia) | gold-formal-core | 11 |
-| `Common` | shared dynamics/transfer/relation infrastructure | — | 23 |
+The module's central definition is `friction σ α ε = σ(1+ε)/(1+α)`. That closed form was
+retracted on 30 July 2026. It is not the first-order expansion of expected delegation
+regret about the origin under any data-generating process, and no affine reparameterisation
+makes it one. Specifically: there is no first-order term in `ε` — the expansion has a
+`Θ(√ε)` cusp at `0⁺` with infinite right-derivative and a discontinuity at exactly `ε = 0`,
+and its sign is belief-model-dependent. The `α` effect is not identified by the design, since
+`E[G](α) = E[G](−α)` is an exact distributional identity. The `σ` result is degree-1
+homogeneity, which is a units identity rather than a comparative static.
 
-Detailed theorem tables for six representative papers follow; the full claim-by-claim mapping for every module lives in `claims_matrix.json`.
+The theorems in that module remain *valid statements about that formula*. Lean did not fail.
+What was wrong was the mapping from those theorems to claims about the world, and the
+mapping is what has been withdrawn. Affected declarations are marked in
+`FarzullaProofs/AxiomOfConsent/` and in that module's `PaperMap.md`.
 
-### Quantum Oscillatory Sampling (TBI-QM)
+**2. The previous depth tiering and theorem count implied substance the library does not have.**
 
-**Paper:** *Quantum Statistics from Oscillatory Sampling* -- [DOI: 10.5281/zenodo.18091063](https://doi.org/10.5281/zenodo.18091063)
+Earlier versions of this file advertised "269 machine-checked theorems" and assigned the
+label `gold-formal-core` to 15 of 16 modules. An adversarial triage that read the proofs
+rather than the statements found that the large majority of those theorems unfold a
+definition and close by `linarith`, `ring` or `simp`; roughly two thirds have proof bodies
+of two lines or fewer, and the longest proof in the library is 19 lines. The tier labels
+were self-assigned — twelve modules were promoted to `gold` on a single day — and the
+verification tool that "checked" them compares status *strings* across four files. It
+verifies that labels agree with each other. It has never verified depth.
 
-| Lean theorem | Paper result | Description |
+Nine modules have been moved to [`archive/`](archive/README.md) and are no longer built or
+claimed. The tier vocabulary has been withdrawn and replaced with a plain description of
+what each module proves.
+
+---
+
+## What this library is
+
+It is a formalisation of the **definitions and elementary algebra** of the accompanying
+papers, machine-checked against Mathlib. That is a real but modest thing, and it is worth
+being exact about its two boundaries:
+
+- Lean checks that the proofs follow from the stated definitions. It does **not** establish
+  that the definitions are faithful renderings of the papers' constructs, and for the
+  shallower modules they plainly are not.
+- Zero `sorry` is not the same as no unproven assumptions. Several modules rest on modelling
+  assumptions that Lean neither verifies nor can verify; these are tracked in
+  `ASSUMPTIONS_LEDGER.md` and restated at point of use.
+
+The library is unreviewed in the peer-review sense. It should be cited as a
+reproducibility-and-coherence artifact, not as independent evidence for any paper's
+substantive claims.
+
+**Current scope:** 10 modules, 190 theorems, zero `sorry`, zero axioms beyond
+`propext` / `Classical.choice` / `Quot.sound` (Lean 4 v4.27.0, Mathlib pinned to `v4.27.0`).
+
+---
+
+## Modules
+
+| Module | Paper | Status | What the Lean proves | Thms |
+|---|---|---|---|---:|
+| `AgonismEndogenisation` | Optimal friction dose (note in preparation) | definitional-algebra-assumption-carried | Minimisation of a scaled parabola, and an argmin-invariance result. Carries two stated modelling assumptions. | 23 |
+| `AxiomOfConsent` | The Axiom of Consent ([arXiv:2601.06692](https://arxiv.org/abs/2601.06692)) | retracted-functional | Monotonicity and bounds for `σ(1+ε)/(1+α)`. **Functional retracted — see above.** | 28 |
+| `ROM` | The Replicator-Optimization Mechanism ([arXiv:2601.06363](https://arxiv.org/abs/2601.06363)) | definitional-algebra | Row-stochastic mass conservation, simplex invariance, skew-symmetry of an RPS payoff matrix, monotonicity of `L/(1+F)`. | 25 |
+| `IdentityThesis` | Identity is Irreducibly Relational | definitional-algebra | Set-theoretic encodings (von Neumann vs Zermelo), complex-arithmetic facts, and an equivalence that holds by definition. | 22 |
+| `Common` | shared infrastructure | (untracked) | Transfer/adversarial skeletons and optimisation/dynamics utilities. Several instantiate tautologically. | 20 |
+| `ConsensualSovereignty` | Consensual Sovereignty | definitional-algebra | Bounds on a stakes-weighted mean. | 19 |
+| `RegimeTenure` | When Suppression Fails (ROM legitimacy carve) | definitional-algebra | Comparative statics of `C₀/b`. The first-passage identity itself is proved by hand in the paper and is **not** formalised. | 16 |
+| `GenreMimicry` | Genre Mimicry | definitional-algebra | Monotonicity of `d/t` and `p/(1−p)`. | 14 |
+| `SemanticVision` | Semantic Vision | definitional-algebra | Jaccard index bounds and symmetry on `Finset`. | 12 |
+| `ROMEthics` | ROM ethics bridge | definitional-algebra | `b − w·h`, and its image under `L/(1+F)`. One theorem depends on the retracted friction functional and is marked. | 11 |
+
+Nine further modules are archived and excluded from all of the above:
+`CBDCPrivacy`, `AsymptoticProtection`, `AutonomousRedteam`, `AMLParadox`, `MonographQualia`,
+`ConsciousnessNominalisation`, `QuantumOscillatory`, `Common/Probability`,
+`Common/Relations`. See [`archive/README.md`](archive/README.md) for what each one actually
+contained and why it was pulled.
+
+---
+
+## Axiom of Consent — withdrawn results
+
+The whole module formalises the retracted functional. Within it, these declarations were
+previously presented as verified results about coordination and are withdrawn as such:
+
+| Declaration | Was presented as | Disposition |
 |---|---|---|
-| `interference_two_path` | Eq. 19 | Two-path interference formula |
-| `cross_term_eq_re_conj_mul` | Eq. 19 (corollary) | Cross-term equals Re(conj(psi\_1) \* psi\_2) |
-| `no_interference_when_orthogonal` | Eq. 24 | Which-path info destroys interference |
-| `normSq_nonneg'` | Section 4.4 | Detection probabilities are non-negative |
-| `normSq_mul'` | Section 4.5 | Intensity is multiplicative |
-| `normSq_zero'` | Section 4.4 | Zero field gives zero intensity |
-| `normSq_conj` | Section 4.5 | Conjugation preserves intensity |
-| `normSq_real_mul` | Section 4.5 | Real scaling: \|rz\|^2 = r^2\|z\|^2 |
-| `double_slit_trig` | Eq. 22 | Half-angle formula for double-slit pattern |
-| `constructive_interference` | Eq. 22 (case) | Maxima at delta=0 give intensity 4A^2 |
-| `destructive_interference` | Eq. 22 (case) | Minima at delta=pi give intensity 0 |
+| `friction_strict_anti_alignment` | F strictly decreasing in alignment | **Withdrawn.** The alignment effect dies on identification, not on sign. |
+| `friction_strict_mono_entropy` | F strictly increasing in entropy | **Withdrawn.** Non-monotone under every belief model tested. |
+| `friction_at_perfect_alignment` | F(σ,1,0) = σ/2 | **Withdrawn** with the σ/2 baseline. The real floor is the quantization floor, alignment-dependent, and exactly zero at ρ = −1/3. |
+| `friction_ge_half_stake` | Global lower bound F ≥ σ/2 | **Withdrawn**, same reason. |
+| `friction_unbounded` | F diverges as α → −1⁺ | **Withdrawn.** Downstream of the retracted signed denominator. |
+| `friction_strict_mono_stake`, `friction_stake_linear` | F increasing/linear in stakes | **Units identity**, not a comparative static. Also subject to an unresolved raw-vs-dimensionless normalisation question. |
+| `friction_zero_of_stake_zero`, `stake_zero_of_friction_zero`, `friction_eq_zero_iff`, `friction_pos` | zero-friction iff zero-stakes | **Statement retained, proof retired.** The result survives on a quantization/deadband argument that is not the one formalised here. |
 
-### Axiom of Consent (Friction Dynamics)
+The quadratic variant `friction_quad*` is a formal variant only. Its original empirical
+motivation was withdrawn earlier as a sign-blind DGP artifact; that is a separate and older
+retraction, and should not be mistaken for this one.
 
-**Paper:** *The Axiom of Consent* -- [arXiv: 2601.06692](https://arxiv.org/abs/2601.06692)
+---
 
-| Lean theorem | Paper result | Description |
-|---|---|---|
-| `friction_zero_of_stake_zero` | Section 2 | Zero stakes implies zero friction |
-| `stake_zero_of_friction_zero` | Section 2 | Zero friction implies zero stakes |
-| `friction_eq_zero_iff` | Section 2 | F=0 iff sigma=0 (biconditional) |
-| `friction_pos` | Section 4, Theorem | Positive stakes generate positive friction |
-| `friction_at_perfect_alignment` | Section 4, Corollary | F(sigma,1,0) = sigma/2 |
-| `friction_ge_half_stake` | Section 4, Corollary | Global lower bound F >= sigma/2 |
-| `friction_strict_anti_alignment` | Section 2 | F is strictly decreasing in alignment |
-| `friction_strict_mono_stake` | Section 2 | F is strictly increasing in stake |
-| `friction_strict_mono_entropy` | Section 2 | F is strictly increasing in entropy |
-| `friction_stake_linear` | Section 2 | F scales linearly in stakes |
-| `friction_nonneg` | Section 2 | F >= 0 for valid parameters |
-| `friction_unbounded` | Section 4 | F diverges as alignment approaches -1 |
-| `friction_quad_nonneg` | Remark 2.5 / App. B.7 | Quadratic form F2 = sigma(1+eps)/(1+alpha^2) is non-negative |
-| `friction_quad_le` | Remark 2.5 / App. B.7 | Quadratic form is bounded: no pole at alpha = -1 |
-| `friction_quad_max_at_zero` | Remark 2.5 | Maximum friction at alpha = 0 |
-| `friction_quad_agrees_at_zero` | Remark 2.5 | Agrees with canonical form at alpha = 0 |
-| `friction_quad_agrees_at_one` | Remark 2.5 | Agrees with canonical form at alpha = 1 |
+## ROM — scope note
 
-The quadratic form F2 is a formal variant only: its original empirical motivation (a U-shape in the companion MARL factorial) was withdrawn as a sign-blind DGP artifact, and AoC v2 retains it solely as an under-determination illustration (Remark 2.5, Appendix B.7). The theorems hold regardless.
-
-### Replicator-Optimization Mechanism (ROM)
-
-**Paper:** *The Replicator-Optimization Mechanism* -- [DOI: 10.5281/zenodo.18090979](https://doi.org/10.5281/zenodo.18090979) / [arXiv: 2601.06363](https://arxiv.org/abs/2601.06363)
-
-| Lean theorem | Paper result | Description |
-|---|---|---|
-| `row_stochastic_sum` | Section 4.1 | Row-stochastic kernel preserves total mass |
-| `rom_simplex_invariant` | Section 4.1 | ROM dynamics preserve probability simplex |
-| `identity_kernel_selection` | Remark 3.1 | Identity kernel collapses transfer to selection |
-| `identity_kernel_row_stochastic` | Remark 3.1 | Identity kernel is row-stochastic |
-| `detailed_balance_zero_flow` | Appendix D | Detailed balance implies zero net flow |
-| `asymmetric_kernel_no_uniform_balance` | Appendix D | Asymmetric mutation violates detailed balance |
-| `rps_skew_symmetric` | Appendix D | RPS payoff is skew-symmetric |
-| `rps_not_potential` | Appendix D | RPS violates potential game condition |
-| `skew_symmetric_nonzero_not_potential` | Appendix D | Skew-symmetric entry implies non-potential |
-| `consent_survival_mono_legitimacy` | Section 5 | Survival increases with legitimacy |
-| `consent_survival_anti_friction` | Section 5 | Survival decreases with friction |
-| `generalized_recovers_consent` | Section 5.4 | Setting w2 = 0 recovers consent survival |
-| `generalized_legitimacy_nonneg` | Section 5.4 | Generalized legitimacy is non-negative |
-| `generalized_survival_mono` | Section 5.4 | Generalized survival preserves monotonicity |
-
-### Regime Tenure (When Suppression Fails)
-
-**Paper:** *When Suppression Fails* -- ROM legitimacy carve, companion paper (in preparation). Its appendix cites this module (sixteen theorems, zero `sorry`) as the machine-checked verification of the tenure law's comparative statics; the first-passage identity T = C0/b is proved by hand there and is not formalized.
-
-| Lean theorem | Paper result | Description |
-|---|---|---|
-| `survival_threshold` | Survival dichotomy | gamma kappa F <= r implies non-positive burden |
-| `draining_iff` | Survival dichotomy | Positive burden iff r < gamma kappa F |
-| `tenure_pos` | Tenure law | Tenure is strictly positive in the draining case |
-| `tenure_anti_burden` | Structural statics | Tenure strictly decreases in the burden |
-| `burden_mono_friction` | Structural statics | Burden strictly increases in friction |
-| `tenure_anti_friction` | dT/dF < 0 | Friction shortens tenure |
-| `tenure_mono_replenishment` | dT/dr > 0 | Replenishment lengthens tenure |
-| `tenure_anti_intensity` | dT/dkappa < 0 | Repression intensity shortens tenure |
-| `tenure_mono_reserves` | dT/dC0 > 0 | Larger reserves lengthen tenure |
-| `full_legitimacy_no_drain` | L = 1 corner | Full legitimacy leaves burden -r <= 0 |
-| `burden_anti_legitimacy` | Legitimacy gate | Legitimacy strictly lowers the burden |
-| `tenure_mono_legitimacy` | dT/dL > 0 | Legitimacy lengthens tenure |
-| `burden_eq_burdenL_zero` | Legitimacy gate | Un-gated burden is the L = 0 slice |
-| `burdenL_mono_friction` | Gated statics | Friction raises the gated burden |
-| `tenure_anti_friction_L` | Gated statics | dT/dF < 0 on the coupled burden |
-| `tenure_mono_replenishment_L` | Gated statics | dT/dr > 0 on the coupled burden |
-
-### Optimal Friction Dose (Agonism Endogenisation)
-
-**Paper:** companion note in preparation. Endogenises the free control coefficients of the Gonzalez & Quandt agonism model (team state `x_{t+1} = f(x_t) + g_A F_t - g_C F_t^2 + noise`, interior optimum `F* = g_A/2g_C`) from the Axiom of Consent friction functional, by modelling entropy as a response to imposed friction: `eps(F) = eps_0 - aF + cF^2`.
-
-| Lean theorem | Paper result | Description |
-|---|---|---|
-| `endogenousFriction_eq_friction` | Setup | G is the AoC friction at friction-dependent entropy |
-| `frictionStar_pos` | Setup | Optimal dose is interior to the feasible set F >= 0 |
-| `endogenousFriction_sub_star` | **T1** | Shift identity G(F) - G(F\*) = (sigma c/(1+alpha))(F - F\*)^2 |
-| `endogenousFriction_star_le` | T2 | F\* = a/2c attains a global minimum |
-| `endogenousFriction_star_lt` | **T2** | The minimum is strict: every other dose is worse |
-| `eq_frictionStar_of_forall_le` | T2 | Any global minimiser equals a/2c |
-| `endogenousFriction_argmin_eq_singleton` | T3 | The argmin set is exactly {a/2c} |
-| `endogenousFriction_minimiser_invariant_stakes_alignment` | **T3** | Minimisers coincide across any two (sigma, alpha) |
-| `endogenousFriction_argmin_invariant_stakes_alignment` | **T3** | Argmin-set equality across any two (sigma, alpha) |
-| `wellDepth_eq` | T4 | G(0) - G(F\*) = sigma a^2 / (4c(1+alpha)) |
-| `wellDepth_strict_mono_stake` | **T4** | Well depth strictly increases in stakes |
-| `wellDepth_strict_anti_alignment` | **T4** | Well depth strictly decreases in alignment |
-| `agonismPayoff_eq_neg_endogenousFriction` | T5 | Agonism payoff = negated friction cost |
-| `agonism_optimum_eq_frictionStar` | **T5** | g_A/(2 g_C) reproduces a/2c exactly |
-| `agonismPayoff_le_at_frictionStar` | T5 | F\* maximises the payoff, for any baseline |
-| `activation_warranted_iff_wellDepth_gt_overhead` | T6 | Activation repays overhead iff well depth exceeds h |
-| `wellDepth_gt_overhead_iff_stake_gt_threshold` | **T7** | Derived stakes threshold: D > h iff sigma > 4hc(1+alpha)/a^2 |
-| `activation_warranted_iff_stake_gt_threshold` | T7 | Same threshold, stated against the primitive G |
-| `stakeThreshold_pos` | T7 | The threshold binds: a non-empty band of stakes is excluded |
-| `stakeThreshold_strict_mono_overhead` | T8 | Threshold strictly increases in the overhead h |
-| `stakeThreshold_strict_mono_alignment` | T8 | Threshold strictly increases in alignment |
-| `stakeThreshold_eq_div_ratio` | T8 | a and c enter only through the ratio a^2/c |
-| `stakeThreshold_strict_anti_ratio` | **T8** | Threshold strictly decreases in a^2/c |
-
-The substantive result is the invariance: the optimal DOSE of friction moves with neither stakes nor alignment, while the PENALTY FOR MIS-DOSING moves with both. The common factor `sigma/(1+alpha)` cancels in the ratio `g_A/(2 g_C)`, which is the mechanism behind the invariance.
-
-T6-T8 close the argument that follows from this. Gonzalez & Quandt trigger agonism when the consequence level clears a threshold (their Eq 20) but give no reason why a threshold in consequence is the right rule -- and after the invariance result the obvious reason is unavailable, since the dose does not move with stakes. With a fixed activation overhead `h > 0`, the reason is that the optimum does not move but the GAIN from reaching it does: `D > h` is *equivalent* to `sigma > 4hc(1+alpha)/a^2`, so the stakes threshold is derived rather than posited. Its comparative statics are predictions: better-aligned teams and costlier procedures need higher stakes before deliberating pays, and a more responsive entropy well (`a^2/c`) lowers the bar. The `sigma`-independence of `h` is what makes the threshold exist at all (`A-AE-OVERHEAD-FIXED`); if the overhead scaled with stakes, `sigma` would cancel and no stakes threshold would remain.
-
-Two **modelling assumptions**, neither verified nor verifiable by Lean, carry every theorem in this module.
-
-- `A-AE-ENT-BRIDGE` — the **entropy bridge**, and the binding one. The `eps` of the Axiom of Consent functional is the proportion of affected parties' *preferences* the consent-holder does not know; the entropy that imposed agonistic friction acts on in Gonzalez & Quandt is *task* entropy over a target variable (`H_t = H(Y | Gamma_t)`, their Eq 12) and *process* entropy over the coordination state (`C_t`, their Eq 15). Identifying those objects is what licenses the substitution, and it is posited by neither source. The domains differ, the levels differ (population-level vs. dyadic human/AI posteriors), the causal direction differs (`eps` is a state property friction *reflects*; theirs is what friction *acts on*), and `eps(F)` collapses two of their state coordinates into one scalar.
-- `A-AE-ENT-QUAD` — the quadratic *form* `eps(F) = eps_0 - aF + cF^2`, posited rather than derived.
-
-Lean verifies the algebra that follows from both and nothing about their adequacy; nothing here estimates `a` or `c` from data. See `ASSUMPTIONS_LEDGER.md` and the module's `PaperMap.md` falsification boundaries.
-
-### Identity is Irreducibly Relational (Identity Thesis)
-
-**Paper:** *Identity is Irreducibly Relational* -- [DOI: 10.5281/zenodo.18186445](https://doi.org/10.5281/zenodo.18186445)
-
-| Lean theorem | Paper result | Description |
-|---|---|---|
-| `self_not_in_refSet` | Axiom 2.2 | A is not in its own referential set |
-| `defined_iff_refSet_nonempty` | Axiom 2.4 | Defined(A) iff R(A) is nonempty |
-| `identity_thesis` | **Theorem 2.5** | Identity presupposes relational structure |
-| `no_self_sufficient` | **Corollary 2.6** | No entity is self-sufficiently identical |
-| `mutual_membership_of_symmetric` | Section 2 | Symmetric delta implies mutual membership |
-| `delta_ext_of_refSet_eq` | Section 2 | Referential identity (Leibniz analogue) |
-| `empty_ne_singleton_zero` | Proposition 4.1 | Empty set differs from {0} |
-| `empty_set_defined` | Proposition 4.1 | Empty set is relationally defined |
-| `empty_set_refSet_nonempty` | Proposition 4.1 | R(emptyset) is nonempty |
-| `ne_univ_defined` | Section 4 | Non-universal sets are defined |
-| `set_self_not_in_refSet` | Section 4 | Set instance of self-exclusion |
-| `complex_i_ne_neg_i` | Section 7.3 | i and -i are distinct |
-| `complex_i_sum_zero` | Section 7.3 | i + (-i) = 0 |
-| `complex_i_sum_nonzero` | Section 7.3 | i + i != 0 |
-| `weak_discernibility_complex` | Section 7.3 | Weak discernibility of conjugate roots |
-| `i_squared` | Section 7.3 | i^2 = -1 |
-| `neg_i_squared` | Section 7.3 | (-i)^2 = -1 |
-| `vonNeumann_two` | Section 7.1 | Von Neumann encoding: 2 = {0,1} |
-| `zermelo_two` | Section 7.1 | Zermelo encoding: 2 = {1} |
-| `benacerraf_two` | **Section 7.1** | Benacerraf: encodings of 2 diverge |
-| `vonNeumann_succ_card` | Section 7.1 | Von Neumann successor cardinality |
-| `zermelo_succ_card` | Section 7.1 | Zermelo successor cardinality |
+`rps_not_potential` states that `rps_payoff 0 1 ≠ rps_payoff 1 0`, which after `simp`
+is `-1 ≠ 1`. It is an asymmetry witness for one payoff matrix. The library defines no
+potential function and no potential game, so the declaration name overstates what is
+proved and should be read as the arithmetic fact it is. The same applies to
+`skew_symmetric_nonzero_not_potential`.
 
 ---
 
 ## Building
 
-### Prerequisites
-
-Install [elan](https://github.com/leanprover/elan) (the Lean version manager):
-
 ```bash
-curl https://elan.lean-lang.org/install.sh -sSf | sh
+curl https://elan.lean-lang.org/install.sh -sSf | sh   # if elan is not installed
+lake exe cache get   # pre-built Mathlib oleans
+lake build
 ```
 
-### Build
-
-```bash
-lake exe cache get   # download pre-built Mathlib oleans (~5 min first time)
-lake build           # build FarzullaProofs (~30 sec)
-```
-
-### Claims Matrix
-
-```bash
-tools/generate_claims_matrix.py           # regenerate claims_matrix.json
-tools/generate_claims_matrix.py --check   # fail if out of sync
-```
+Archived modules are outside the `FarzullaProofs` library target and are not built.
 
 ### Verification
 
 ```bash
 tools/verify_papermap_refs.py                               # mapping -> declaration existence
 tools/verify_claims_consistency.py --report reports/paper_verification_report.md
-make verify                                                 # one-command full verification
+make verify
 ```
 
-### In-House Documentation
-
-- `reports/INHOUSE_FORMALIZATION_DOCUMENTATION.md`
-- `reports/METHODS_FORMAL_VERIFICATION_WORKFLOW.md`
-- `reports/ALL_PAPERS_VERIFICATION_EXECUTION_PLAN.md`
-
-### CI
-
-GitHub Actions runs `lake build` on every push via [lean-action](https://github.com/leanprover/lean-action). Documentation is auto-deployed to GitHub Pages via [docgen-action](https://github.com/leanprover-community/docgen-action).
-
----
-
-## Project Structure
-
-```
-FarzullaProofs/
-|-- Basic.lean                              # Root module documentation
-|-- Common/
-|   |-- Probability.lean                    # Shared probability utilities
-|   |-- Optimization.lean                   # Shared optimization utilities
-|   |-- Dynamics.lean                       # Shared dynamics utilities
-|   |-- Adversarial.lean                    # Relational identity + dissensus skeletons
-|   |-- Transfers.lean                      # Generic transfer theorems
-|   +-- Relations.lean                      # Shared relation utilities
-|-- QuantumOscillatory/
-|   +-- Interference.lean                   # TBI-QM: 11 theorems
-|-- AxiomOfConsent/
-|   |-- Friction.lean                       # AoC core friction theorems
-|   +-- Advanced.lean                       # AoC gold extensions
-|   +-- Transfers.lean                      # AoC instantiation of adversarial transfers
-|-- ROM/
-|   |-- Basic.lean                          # ROM core dynamics/results
-|   +-- Advanced.lean                       # ROM gold extensions
-|   +-- Transfers.lean                      # ROM instantiation of adversarial transfers
-|-- RegimeTenure/
-|   +-- Basic.lean                          # Tenure law for the ROM legitimacy carve: 16 theorems
-|-- AgonismEndogenisation/
-|   +-- Basic.lean                          # Optimal friction dose, agonism-gain correspondence, activation threshold: 23 theorems
-|-- ConsensualSovereignty/
-|   |-- Definitions.lean                    # Consent primitives
-|   |-- Core.lean                           # Core alignment/friction claims
-|   |-- Dynamics.lean                       # Legitimacy dynamics
-|   +-- Advanced.lean                       # Gold extensions
-|   +-- Transfers.lean                      # Consov instantiation of adversarial transfers
-|-- ROMEthics/
-|   |-- Basic.lean                          # Bronze welfare core
-|   +-- Bridge.lean                         # Silver bridge to ROM + AoC friction
-|   +-- Advanced.lean                       # Gold survival/welfare bounds extensions
-|-- SemanticVision/
-|   |-- Basic.lean                          # Bronze Jaccard core
-|   +-- Bridge.lean                         # Silver distance/symmetry bridge
-|   +-- Advanced.lean                       # Gold disjointness/bounds extensions
-|-- GenreMimicry/
-|   |-- Basic.lean                          # Bronze rate/odds core
-|   +-- Bridge.lean                         # Silver complement/monotonicity bridge
-|   +-- Advanced.lean                       # Gold odds/rate closed-form extensions
-|-- AMLParadox/
-|   |-- Basic.lean                          # Bronze AML utility core
-|   +-- Bridge.lean                         # Silver rates/advantage bridge
-|   +-- Advanced.lean                       # Gold utility/advantage extensions
-|-- AsymptoticProtection/
-|   |-- Basic.lean                          # Bronze protection-level core
-|   +-- Bridge.lean                         # Silver saturation-gap bridge
-|   +-- Advanced.lean                       # Gold monotonicity/saturation extensions
-|-- AutonomousRedteam/
-|   |-- Basic.lean                          # Bronze residual-incidents core
-|   +-- Bridge.lean                         # Silver reduction-ratio bridge
-|   +-- Advanced.lean                       # Gold residual-ratio equivalence extensions
-|-- CBDCPrivacy/
-|   |-- Basic.lean                          # Bronze epsilon composition core
-|   +-- Bridge.lean                         # Silver repeated-composition bridge
-|   +-- Advanced.lean                       # Gold composition algebra extensions
-|-- ConsciousnessNominalisation/
-|   |-- Basic.lean                          # Bronze grounding-gap core
-|   +-- Bridge.lean                         # Silver grounding-deficit bridge
-|   +-- Advanced.lean                       # Gold grounding-gap/deficit equivalence extensions
-|-- MonographQualia/
-|   |-- Basic.lean                          # Bronze qualia-distance core
-|   +-- Bridge.lean                         # Silver qualia-energy/metric bridge
-|   +-- Advanced.lean                       # Gold distance/energy equivalence extensions
-+-- IdentityThesis/
-    |-- Basic.lean                          # Delta-framework: 6 theorems + 1 class
-    |-- SetTheory.lean                      # ZFC instance: 5 theorems + 1 instance
-    +-- Structuralism.lean                  # Weak discernibility + Benacerraf: 11 theorems + 2 defs
-```
+Both tools check *consistency of metadata*: that declarations named in a `PaperMap.md`
+exist, and that status strings agree across files. Neither assesses whether a proof does
+any work. A `PASS` from `make verify` means the bookkeeping is coherent. It is not an audit.
 
 ---
 
 ## Citation
 
-If you use this code in your research, please cite:
-
 ```bibtex
 @software{farzulla2026leanformalizations,
-  author       = {Farzulla, Murad},
-  title        = {{FarzullaProofs}: Machine-Checked Proofs for Interdisciplinary Research},
-  year         = {2026},
-  version      = {2.0.0},
-  url          = {https://github.com/studiofarzulla/lean-formalizations},
-  note         = {Lean 4 v4.27.0, Mathlib v4.27.0}
+  author  = {Farzulla, Murad},
+  title   = {{FarzullaProofs}: Lean 4 Formalisations of Definitions and Elementary Algebra},
+  year    = {2026},
+  version = {3.0.0},
+  url     = {https://github.com/dissensus-ai/lean-formalizations},
+  note    = {Lean 4 v4.27.0. Supersedes v2.0.0, which contained a retracted functional
+             and withdrawn depth claims.}
 }
 ```
+
+Do not cite v2.0.0 (`10.5281/zenodo.21315611`). It is superseded for the reasons in
+[Read this first](#read-this-first).
 
 ---
 
 ## License
 
-This work is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

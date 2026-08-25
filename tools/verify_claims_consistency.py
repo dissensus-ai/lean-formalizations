@@ -14,10 +14,30 @@ DEFAULT_REPORT = ROOT / "reports" / "paper_verification_report.md"
 
 HEAD_RE = re.compile(r"^##\s+(.*)$")
 BULLET_RE = re.compile(r"^-\s+(.*)$")
-# Coverage-table row in the root README: | `Module` | paper | status | theorems |
+# Coverage-table row in the root README:
+#   | `Module` | paper | status | what the Lean proves | theorems |
 # The trailing theorem count is what distinguishes these from the per-module
 # theorem tables, whose third column is prose.
-README_ROW_RE = re.compile(r"^\|\s*`([A-Za-z0-9_]+)`\s*\|[^|]*\|\s*([^|]+?)\s*\|\s*\d+\s*\|$")
+README_ROW_RE = re.compile(
+    r"^\|\s*`([A-Za-z0-9_]+)`\s*\|[^|]*\|\s*([^|]+?)\s*\|[^|]*\|\s*\d+\s*\|$"
+)
+
+# Status vocabulary. The Bronze/Silver/Gold tiering was withdrawn in the August 2026
+# audit: it was self-assigned, it was applied to nearly every module, and the gates
+# below keyed on the substrings "gold"/"silver" — so relabelling a module to anything
+# else silently switched enforcement off. Statuses are now an explicit closed set and
+# an unrecognised status is a FAIL, not a pass.
+KNOWN_STATUSES = {
+    "definitional-algebra",
+    "definitional-algebra-assumption-carried",
+    "retracted-functional",
+}
+# Statuses that assert dependence on assumptions Lean cannot discharge. These must
+# carry non-empty paper-level assumption tags.
+STATUSES_REQUIRING_TAGS = {
+    "definitional-algebra-assumption-carried",
+    "retracted-functional",
+}
 
 
 def parse_sections(text: str) -> Dict[str, List[str]]:
@@ -108,12 +128,18 @@ def main() -> int:
             c for c in gold_or_transfer if c.get("assumption_scope") != "claim_level"
         ]
 
-        # Rule: gold/silver modules must have non-empty paper-level assumption tags.
+        # Rule: modules carrying assumptions must expose non-empty paper-level tags.
+        #
+        # This used to key on the substrings "gold"/"silver". That was a hole: relabelling a
+        # module to any status not containing those words silently disabled enforcement,
+        # so a downgrade looked like a pass. The check now works off an explicit status
+        # vocabulary and FAILS CLOSED on anything it does not recognise.
         paper_tags = cm_papers.get(module, {}).get("assumption_tags", [])
-        gold_needs_tags = "gold" in cov_status
-        silver_needs_tags = "silver" in cov_status
-        gold_missing_tags = gold_needs_tags and not paper_tags
-        silver_missing_tags = silver_needs_tags and not paper_tags
+        status_unknown = cov_status not in KNOWN_STATUSES
+        needs_tags = cov_status in STATUSES_REQUIRING_TAGS
+        gold_needs_tags = needs_tags  # retained key name for report compatibility
+        gold_missing_tags = needs_tags and not paper_tags
+        silver_missing_tags = status_unknown
 
         # Rule: modules with transfer claims should have assumption tags in matrix.
         transfer_missing_tags = len(transfer_without_tags) > 0
@@ -162,7 +188,7 @@ def main() -> int:
     lines.append("")
     lines.append("## Per-paper checks")
     lines.append("")
-    lines.append("| Module | Coverage | Claims | PaperMap | README | Claims | Gold | Transfer | Tags | Missing CL | Status Sync | Gold Tags | Silver Tags | Transfer Tags | Claim-level | Result |")
+    lines.append("| Module | Coverage | Claims | PaperMap | README | Claims | Gated | Transfer | Tags | Missing CL | Status Sync | Assumption Tags | Status Known | Transfer Tags | Claim-level | Result |")
     lines.append("|---|---|---|---|---|---:|---:|---:|---:|---:|---|---|---|---|---|---|")
     for r in rows:
         lines.append(
@@ -178,11 +204,19 @@ def main() -> int:
     lines.append("")
     lines.append("- `Status Sync`: `coverage.json`, `claims_matrix.json`, `PaperMap.md`, and the root `README.md` coverage table must all carry the same status.")
     lines.append("  Scope: checked for modules tracked in `coverage.json`/`claims_matrix.json` only, so README rows for untracked shared infrastructure (`Common`) are ignored.")
-    lines.append("  A `-prospective` suffix marks a formalization-first module with no manuscript yet; it keeps its tier's gates, because the gold/silver rules key on substrings.")
-    lines.append("- `Gold Tags`: modules with `gold` status must expose non-empty assumption tags.")
-    lines.append("- `Silver Tags`: modules with `silver` status must expose non-empty assumption tags.")
+    lines.append("- `Assumption Tags`: modules whose status carries assumptions "
+                 f"({', '.join(sorted(STATUSES_REQUIRING_TAGS))}) must expose non-empty assumption tags.")
+    lines.append("- `Status Known`: the status must be in the declared vocabulary "
+                 f"({', '.join(sorted(KNOWN_STATUSES))}). Unrecognised statuses FAIL. "
+                 "This is deliberate: the previous version keyed on the substrings `gold`/`silver`, "
+                 "so relabelling a module to anything else silently disabled its gates.")
     lines.append("- `Transfer Tags`: modules with transfer mappings must expose assumption tags in matrix.")
-    lines.append("- `Claim-level`: gold modules must use claim-level assumptions on gold/transfer claims.")
+    lines.append("- `Claim-level`: assumption-carrying modules must use claim-level assumptions on gold/transfer claims.")
+    lines.append("")
+    lines.append("**What this report is not.** Every check here is a metadata-consistency check: "
+                 "that labels agree across files and that declared tags are present. Nothing here "
+                 "assesses whether a proof does any work. A `PASS` means the bookkeeping is coherent. "
+                 "It is not an audit of mathematical substance.")
 
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text("\n".join(lines) + "\n", encoding="utf-8")

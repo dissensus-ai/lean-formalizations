@@ -61,4 +61,4 @@
 - Bridge theorems convert similarity to a bounded symmetric distance view.
 
 ## Status
-- gold-formal-core
+- definitional-algebra

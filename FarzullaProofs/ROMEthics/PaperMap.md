@@ -59,4 +59,4 @@
 - Alignment-transfer claims depend on AoC friction monotonicity and ROM anti-friction survival assumptions as imported.
 
 ## Status
-- gold-formal-core
+- definitional-algebra

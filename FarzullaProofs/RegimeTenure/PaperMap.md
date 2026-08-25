@@ -64,4 +64,4 @@
 - The first-passage identity (mean tenure `= C₀/b`) itself is proved by hand in the paper's appendix and is outside the formalized scope.
 
 ## Status
-- gold-formal-core
+- definitional-algebra

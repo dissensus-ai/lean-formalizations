@@ -1,5 +1,31 @@
 # PaperMap: AxiomOfConsent
 
+> **RETRACTED MAPPING — 30 July 2026.**
+>
+> This module formalises `friction σ α ε = σ(1+ε)/(1+α)`, a closed form that has been
+> retracted. It is not the first-order expansion of expected delegation regret about the
+> origin under any DGP: there is no first-order term in ε (Θ(√ε) cusp at 0⁺, sign
+> belief-model-dependent, ε-exponent flips sign with α); α is not identified, since
+> `E[G](α) = E[G](−α)` is an exact distributional identity; and the σ result is a units
+> identity rather than a comparative static.
+>
+> The declarations named below are valid statements about that formula. **What is
+> withdrawn is the mapping from them to the manuscript's claims**, and with it the
+> previous "12/12 match" claim.
+>
+> | Declaration | Disposition |
+> |---|---|
+> | `friction_strict_anti_alignment` | Withdrawn — alignment effect dies on identification |
+> | `friction_strict_mono_entropy`, `friction_mono_entropy` | Withdrawn — non-monotone under every belief model |
+> | `friction_at_perfect_alignment`, `friction_ge_half_stake` | Withdrawn with the σ/2 baseline |
+> | `friction_unbounded` | Withdrawn — downstream of the retracted signed denominator |
+> | `friction_strict_mono_stake`, `friction_stake_linear`, `friction_mono_stake` | Units identity, not a comparative static; also subject to an unresolved normalisation question |
+> | `friction_zero_of_stake_zero`, `stake_zero_of_friction_zero`, `friction_eq_zero_iff`, `friction_pos` | Statement retained, **proof retired** — the result survives on a quantization/deadband argument not formalised here |
+> | `friction_at_zero_alignment`, `friction_at_zero_entropy`, `friction_at_max_entropy`, `friction_le_linear_upper` | Properties of the retracted functional; no current mapping |
+>
+> The rectified apparatus replaces the single functional with three typed objects:
+> `G := W*(principal-executed) − W(realised)`, `F := max(G, 0)`, `B := max(−G, 0)`.
+
 ## Canonical paper
 - papers-official/axiom-of-consent/main_v3_hedged.tex
 
@@ -71,4 +97,4 @@ Lean theorems above are valid independent of empirical adequacy.
 - If path variation witness is absent, no-static transfer theorem is not triggered.
 
 ## Status
-- gold-formal-core
+- retracted-functional

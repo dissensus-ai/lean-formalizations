@@ -66,4 +66,4 @@
 - Bridge layer adds complement and monotonicity structure for comparative analysis.
 
 ## Status
-- gold-formal-core
+- definitional-algebra

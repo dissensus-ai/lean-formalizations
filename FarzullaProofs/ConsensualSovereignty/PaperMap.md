@@ -66,4 +66,4 @@
 - If path variation witness is absent, no-static transfer theorem is not triggered.
 
 ## Status
-- gold-formal-core
+- definitional-algebra

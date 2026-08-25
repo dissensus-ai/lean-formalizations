@@ -16,7 +16,14 @@
 - Section 4.1 normalization -> `row_stochastic_sum`, `row_stochastic_sum_const`
 - Section 4.1 simplex invariance -> `rom_simplex_invariant`
 - Remark 3.1 -> `identity_kernel_selection`, `identity_kernel_row_stochastic`
-- Appendix D detailed balance/non-potential -> `detailed_balance_zero_flow`, `rps_not_potential`
+- Appendix D detailed balance -> `detailed_balance_zero_flow`
+- Appendix D payoff asymmetry -> `rps_not_potential`, `skew_symmetric_nonzero_not_potential`
+  — **scope note (2026-08-25):** these declarations are named for a potential-game
+  conclusion the library does not establish. `rps_not_potential` states
+  `rps_payoff 0 1 ≠ rps_payoff 1 0`, which reduces under `simp` to `-1 ≠ 1`. No potential
+  function and no potential game are defined anywhere in this library, so the theorems are
+  asymmetry witnesses for one payoff matrix and nothing more. The manuscript's
+  non-potential claim is argued in the paper and is **not** machine-checked here.
 - Section 5 consent survival monotonicity -> `consent_survival_mono_legitimacy`, `consent_survival_anti_friction`
 - Section 5.4 generalized legitimacy definition -> `generalized_legitimacy`
 - Section 5.4 generalized survival definition -> `generalized_survival`
@@ -65,4 +72,4 @@
 - If path variation witness is absent, no-static transfer theorem is not triggered.
 
 ## Status
-- gold-formal-core
+- definitional-algebra

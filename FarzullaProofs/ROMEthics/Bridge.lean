@@ -32,7 +32,14 @@ theorem ethicalSurvival_eq_rom_survival_of_zero_harm (benefit weight F : ℝ) :
   unfold ethicalSurvival ROM.consent_survival welfareScore
   ring_nf
 
-/-- THM-ROMEthics-silver-5: Better alignment increases ethical survival via reduced friction. -/
+/-- THM-ROMEthics-silver-5: Better alignment increases ethical survival via reduced friction.
+
+**WITHDRAWN 2026-07-30.** This is the only declaration in `ROMEthics` that depends on the
+retracted Axiom of Consent functional: it is discharged via
+`AxiomOfConsent.friction_strict_anti_alignment`, whose alignment effect dies on
+identification (`E[G](α) = E[G](−α)` is an exact distributional identity). The implication
+holds as algebra about `σ(1+ε)/(1+α)`; it is not evidence that better alignment raises
+ethical survival. Nothing else in this module depends on the retracted functional. -/
 theorem ethicalSurvival_mono_alignment_via_friction
     {benefit harm weight σ α₁ α₂ ε : ℝ}
     (hW : 0 < welfareScore benefit harm weight)
